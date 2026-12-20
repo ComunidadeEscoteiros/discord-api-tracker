@@ -3506,11 +3506,9 @@
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 100,
-        "ranges": [
-          "0 - 10000"
-        ]
+        "from": 100,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 0,
@@ -4850,23 +4848,22 @@
     "title": "Phoenix rollout",
     "hash_key": null,
     "platforms": [
-      "android"
+      "android",
+      "ios"
     ],
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 1,
-        "ranges": [
-          "0 - 100"
-        ]
+        "from": 1,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 2,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 2,
         "ranges": [
-          "100 - 200"
+          "0 - 200"
         ]
       },
       {
@@ -5442,24 +5439,24 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 5.25,
+        "from": 5,
+        "to": 6,
         "ranges": [
-          "0 - 200",
+          "0 - 150",
           "3000 - 3100",
-          "5000 - 5125",
-          "7500 - 7600"
+          "5000 - 5150",
+          "7500 - 7700"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 94.75,
+        "from": 95,
+        "to": 94,
         "ranges": [
-          "200 - 3000",
+          "150 - 3000",
           "3100 - 5000",
-          "5125 - 7500",
-          "7600 - 10000"
+          "5150 - 7500",
+          "7700 - 10000"
         ]
       }
     ]
@@ -5906,26 +5903,19 @@
     "id": "2026-11-quest-home-hero-shared-ad-refresh",
     "title": "Quest home hero shared ad refresh",
     "hash_key": null,
-    "platforms": [
-      "android",
-      "desktop"
-    ],
+    "platforms": [],
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 10,
-        "ranges": [
-          "0 - 1000"
-        ]
+        "from": 10,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 2,
-        "from": 0,
-        "to": 10,
-        "ranges": [
-          "1000 - 2000"
-        ]
+        "from": 10,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
@@ -6574,7 +6564,8 @@
     "title": "Waterwheels discover",
     "hash_key": null,
     "platforms": [
-      "android"
+      "android",
+      "ios"
     ],
     "variants": [
       {
@@ -6927,26 +6918,28 @@
     "variants": [
       {
         "variant": 0,
-        "from": 25,
-        "to": 37.5,
+        "from": 37.5,
+        "to": 50,
         "ranges": [
           "0 - 500",
           "1000 - 1500",
           "2000 - 2500",
           "3000 - 4000",
-          "5000 - 6250"
+          "5000 - 6250",
+          "7500 - 8750"
         ]
       },
       {
         "variant": 1,
-        "from": 25,
-        "to": 37.5,
+        "from": 37.5,
+        "to": 50,
         "ranges": [
           "500 - 1000",
           "1500 - 2000",
           "2500 - 3000",
           "4000 - 5000",
-          "6250 - 7500"
+          "6250 - 7500",
+          "8750 - 10000"
         ]
       }
     ]
@@ -7290,18 +7283,20 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 5,
         "ranges": [
-          "0 - 100"
+          "0 - 100",
+          "200 - 600"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 5,
         "ranges": [
-          "100 - 200"
+          "100 - 200",
+          "600 - 1000"
         ]
       }
     ]
@@ -7398,10 +7393,10 @@
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
-          "0 - 1000"
+          "0 - 2500"
         ]
       }
     ]
@@ -7434,6 +7429,84 @@
           "150 - 200",
           "600 - 1000",
           "1500 - 2000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-clear-fetching-offer-cache",
+    "title": "Clear fetching offer cache",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "0 - 500",
+          "1000 - 1750",
+          "2500 - 3750",
+          "5000 - 6250",
+          "7500 - 8750"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "500 - 1000",
+          "1750 - 2500",
+          "3750 - 5000",
+          "6250 - 7500",
+          "8750 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-custom-typing-indicator-desktop",
+    "title": "Custom typing indicator desktop",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 10.1,
+        "ranges": [
+          "0 - 10",
+          "100 - 150",
+          "300 - 350",
+          "1000 - 1100",
+          "2000 - 2100",
+          "3000 - 3100",
+          "4000 - 4100",
+          "5000 - 5100",
+          "6000 - 6200",
+          "8000 - 8200"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 89.9,
+        "ranges": [
+          "10 - 100",
+          "150 - 300",
+          "350 - 1000",
+          "1100 - 2000",
+          "2100 - 3000",
+          "3100 - 4000",
+          "4100 - 5000",
+          "5100 - 6000",
+          "6200 - 8000",
+          "8200 - 10000"
         ]
       }
     ]
