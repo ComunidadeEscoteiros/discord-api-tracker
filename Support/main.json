@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "support",
-  "generated_at": "2026-12-20T01:22:22.717Z",
+  "generated_at": "2026-12-20T01:33:22.910Z",
   "total": 537,
   "articles": [
     {
@@ -660,11 +660,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/1500005292701-How-to-Access-an-Age-Restricted-Server-FAQ",
       "locale": "en-us",
       "created_at": "2021-03-29T22:55:05Z",
-      "updated_at": "2026-12-20T01:09:14Z",
+      "updated_at": "2026-12-20T01:28:23Z",
       "published_at": null,
       "body_hash": "729dc4c5ccf52b20c9809fa0b9bf0d845ec4adfa4b2b7c870bdca2b1195d117b",
       "thumbnail_url": null,
-      "article_hash": "c995721777aa0027876f411e5de611ef471479a76fd2de8e6276a9cb963a5fdf",
+      "article_hash": "14401d20481be7c26f460b4f32309eac75eb7292b8bbe75d6002a2cc18b7e873",
       "notification_hash": "32023a471f64f6628845598bfbcedd57f039990571e5ec6e844c0c44cc4d3477"
     },
     {
@@ -1180,11 +1180,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/205093487-How-do-I-enable-my-mic-in-Chrome",
       "locale": "en-us",
       "created_at": "2015-03-17T20:07:59Z",
-      "updated_at": "2026-12-20T00:53:04Z",
+      "updated_at": "2026-12-20T01:24:57Z",
       "published_at": null,
       "body_hash": "58d135e5008eca277f083446e484c6562739d6219001c24986eb7fb7ed182b9e",
       "thumbnail_url": null,
-      "article_hash": "5bda633feebe156e0a5a5692c2add7f6870244a5faec73a50c323f91985a0fdd",
+      "article_hash": "0c4df1e176c4f51afe13da57e4d0aea80e4e42690b79275315c4a91c3846474c",
       "notification_hash": "858695cb40cdf24e0bd1b097365c78aa11f6053a653fb07195c730f84504fc36"
     },
     {
@@ -2012,11 +2012,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/22225542459415-Data-Used-for-Sponsored-Content-on-Discord",
       "locale": "en-us",
       "created_at": "2024-03-20T22:41:58Z",
-      "updated_at": "2026-12-20T01:14:45Z",
+      "updated_at": "2026-12-20T01:23:43Z",
       "published_at": null,
       "body_hash": "a2ca91344fbf77c704984cabe0cbcf42e26f7d77cce6a07cd44c4bd3034038fe",
       "thumbnail_url": null,
-      "article_hash": "d3aea009a2cf2eb8e7f01a995007b3f26fbba4f4659fa8c4bac6151f72997358",
+      "article_hash": "00c5246ccc00ae79be5bd075f3ff416be2f77213c3fea2970746c457028f5a14",
       "notification_hash": "5e1db414b8ba2f0953079dd959c8311a6a37424c580ca500c2f811fc5727c0cc"
     },
     {
@@ -4469,11 +4469,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360040724612-Why-is-Discord-asking-for-my-birthday",
       "locale": "en-us",
       "created_at": "2020-03-19T00:18:15Z",
-      "updated_at": "2026-12-20T01:20:56Z",
+      "updated_at": "2026-12-20T01:29:00Z",
       "published_at": null,
       "body_hash": "cc4ca42bdb1a8b9a1ac21477872d70c2459a6bb821c4ae5c6ba9b7eeb8d8828f",
       "thumbnail_url": null,
-      "article_hash": "36cc4e9d89bba0a194d68d494a09675cd62c832d3925f64eb1ce2f139b2698c9",
+      "article_hash": "310293f887e281656923cd76428c5e5e7bd96a0c0527cda7d45f256f2b87c0fe",
       "notification_hash": "49a54ae8a493bfcc8b70f079d01637d364dea839aa9abd0976488959b728927f"
     },
     {
@@ -4911,11 +4911,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360060145013-Why-isn-t-my-DM-going-through",
       "locale": "en-us",
       "created_at": "2020-11-30T20:42:12Z",
-      "updated_at": "2026-12-20T01:19:54Z",
+      "updated_at": "2026-12-20T01:28:19Z",
       "published_at": null,
       "body_hash": "2248ddb05ee625e377f8a31906e73c95b97405bdd0a827e68a0ebcc9ca4730db",
       "thumbnail_url": null,
-      "article_hash": "0b023759b3e6cb6b02d996185ab06876c5883210ed105666019ef119ff96b95c",
+      "article_hash": "8fa9667dbb3d81b95a2a335e5159e0532433aaacff5afeabe7e101e69614bc30",
       "notification_hash": "25973178779992e9d3763ff26a61c8ea7276b5f4bd21cce8d3354c47d82e9cd3"
     },
     {
@@ -5652,11 +5652,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/42536197426071-Discord-s-Beta-Programs-FAQ",
       "locale": "en-us",
       "created_at": "2026-08-06T23:24:18Z",
-      "updated_at": "2026-12-18T23:48:06Z",
+      "updated_at": "2026-12-20T01:26:16Z",
       "published_at": null,
       "body_hash": "8c500499236e4c83f2d9ad8b09fd983129fb3726d0c1c876210c451ebee9e546",
       "thumbnail_url": null,
-      "article_hash": "98351e8ce636394f53aad404fc2524aa15337df1061e6a6ce9ad4976e7ce526a",
+      "article_hash": "5e101cbf1ca711635d4b2079502a11b818dea1517ac609cc5a740e1ca506474a",
       "notification_hash": "ed0c43c363e89e32e2ae5cf2bb851a4f52644df6d23b7a90348585bfe66747e8"
     },
     {
@@ -6575,11 +6575,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/45653406599575-How-to-Try-Discord-Phoenix-with-Nitro-Early-Access",
       "locale": "en-us",
       "created_at": "2026-12-08T23:00:06Z",
-      "updated_at": "2026-12-20T01:00:51Z",
+      "updated_at": "2026-12-20T01:23:16Z",
       "published_at": null,
       "body_hash": "41fb75be86a2941d187c7f21c8c67ec17692e385cf47420758887947f12bf143",
       "thumbnail_url": null,
-      "article_hash": "1d4f4362b6b84e61c6d4abce491c1816c590ddf6ce440b259a8a99db98f217ce",
+      "article_hash": "5105cb77660ae571596b618c88ae8a69652fe06db26fb28cd908f8594cc2f3dc",
       "notification_hash": "82bd6731580264a73bc5ced1c1695c40eeeee77ef296019fe860ca1ba751ff33"
     },
     {
