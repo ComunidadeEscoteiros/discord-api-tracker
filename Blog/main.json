@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "blog",
-  "generated_at": "2026-12-17T19:51:25.698Z",
-  "total": 113,
+  "generated_at": "2026-12-22T18:43:24.760Z",
+  "total": 114,
   "articles": [
     {
       "id": "a-cornucopia-of-updates-make-discord-on-desktop-fresher-than-a-crisp-fall-breeze",
@@ -595,6 +595,19 @@
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6360419dba12275999ef0eee_Summer_August.png",
       "article_hash": "bdd11c35a98e3a58066519e17f2f6475108c4d6f78c8fd9aada07c5a56e303cd",
       "notification_hash": "7c5518378fa7e55fc3799de3d50882c5301c3726d0c96689a9208d4e7de7aebc"
+    },
+    {
+      "id": "discord-update-december-22-2026",
+      "title": "Discord Update: December 22, 2026",
+      "url": "https://discord.com/blog/discord-update-december-22-2026",
+      "locale": "en-us",
+      "created_at": "2026-12-22T00:00:00.000Z",
+      "updated_at": "2026-12-22T00:00:00.000Z",
+      "published_at": "2026-12-22T00:00:00.000Z",
+      "body_hash": "530d03aab3cd89f2d310dd3738f3592dc24dfdd1eac3277ef7722c566a002d66",
+      "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/657a71a24b4bc2f1879762ea_Winter_December.png",
+      "article_hash": "99a09f7ad373644f4316d21ec2811266ccb11c4e07e8c0825abf6c3ac706e4d0",
+      "notification_hash": "ad1e6064a037fcc98c620b34a707ab1452d03c129e720ec8638bb1b5e95f2b6a"
     },
     {
       "id": "discord-update-june-25-2026-changelog",
