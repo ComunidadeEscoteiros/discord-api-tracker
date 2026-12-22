@@ -46402,5 +46402,226 @@
       "button_label": "Play Game",
       "subtitle": "Don’t just play the hero; become one"
     }
+  },
+  {
+    "id": "1582243620306690138",
+    "config_version": 2,
+    "starts_at": "2026-12-22T03:00:00+00:00",
+    "expires_at": "2027-01-01T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://wutheringwaves.onelink.me/jkoc/cqukcd7n",
+      "id": "1247227126416146462",
+      "name": "Wuthering Waves"
+    },
+    "assets": {
+      "hero": "quests/1582243620306690138/1583312803500916746.jpg",
+      "hero_video": "quests/1582243620306690138/1582687954495864862_720.mp4",
+      "quest_bar_hero_blurhash": "IRgKNIgGi3Zoeoh4ZpeEcFYJRg==",
+      "quest_bar_hero": "quests/1582243620306690138/1582244976614445237.jpg",
+      "quest_bar_hero_video": "quests/1582243620306690138/1582245464432975882_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1582243620306690138/1582244505674063966.jpg",
+      "game_tile_dark": "quests/1582243620306690138/1582687867057217636.png",
+      "logotype_light": "quests/1582243620306690138/1582244582152863764.png",
+      "logotype_dark": "quests/1582243620306690138/1582244582110929038.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Embers of Everbright",
+      "game_title": "Wuthering Waves",
+      "game_publisher": "Kuro Games"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1247227126416146462"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1247227126416146462"
+            }
+          ],
+          "external_ids": []
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1247227126416146462"
+            }
+          ],
+          "external_ids": []
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://wutheringwaves.onelink.me/jkoc/cqukcd7n",
+      "button_label": "Play Now",
+      "subtitle": "Play Wuthering Waves V4.0 and claim 10 free pulls! "
+    }
+  },
+  {
+    "id": "1582246558433542254",
+    "config_version": 2,
+    "starts_at": "2026-12-22T03:00:00+00:00",
+    "expires_at": "2027-01-01T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://wutheringwaves.onelink.me/jkoc/cqukcd7n",
+      "id": "1247227126416146462",
+      "name": "Wuthering Waves"
+    },
+    "assets": {
+      "hero": "quests/1582246558433542254/1583313081361105026.jpg",
+      "hero_video": "quests/1582246558433542254/1582247860202635385_720.mp4",
+      "quest_bar_hero_blurhash": "IRgKNIgGi3Zoeoh4ZpeEcFYJRg==",
+      "quest_bar_hero": "quests/1582246558433542254/1582247307880046642.jpg",
+      "quest_bar_hero_video": "quests/1582246558433542254/1582247868696367175_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1582246558433542254/1582247119342010368.jpg",
+      "game_tile_dark": "quests/1582246558433542254/1582688377063612497.png",
+      "logotype_light": "quests/1582246558433542254/1582247180284993576.png",
+      "logotype_dark": "quests/1582246558433542254/1582247179618361434.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Wuthering Waves Trailer",
+      "game_title": "Wuthering Waves",
+      "game_publisher": "Kuro Games"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 34,
+          "assets": {
+            "video": {
+              "url": "quests/1582246558433542254/1582689024013762622_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582246558433542254/1582689055437758485.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1582246558433542254/1582689024013762622_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582246558433542254/1582689055437758485.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1582246558433542254/1582689024013762622.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582246558433542254/1582689055437758485.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 34,
+          "assets": {
+            "video": {
+              "url": "quests/1582246558433542254/1582689024013762622_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582246558433542254/1582689055437758485.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1582246558433542254/1582689024013762622_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582246558433542254/1582689055437758485.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1582246558433542254/1582689024013762622.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582246558433542254/1582689055437758485.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://wutheringwaves.onelink.me/jkoc/cqukcd7n",
+      "button_label": "Play Now",
+      "subtitle": "Play Wuthering Waves V4.0 and claim 10 free pulls! "
+    }
   }
 ]
