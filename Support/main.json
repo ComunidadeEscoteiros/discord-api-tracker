@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "support",
-  "generated_at": "2026-12-22T12:38:34.809Z",
+  "generated_at": "2026-12-22T12:49:32.208Z",
   "total": 539,
   "articles": [
     {
@@ -140,11 +140,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/115000070311-Quick-Switcher",
       "locale": "en-us",
       "created_at": "2017-03-30T00:56:14Z",
-      "updated_at": "2026-12-22T10:26:20Z",
+      "updated_at": "2026-12-22T12:46:46Z",
       "published_at": null,
       "body_hash": "1be2a59a1b7decd6aa55f2786ead6ba4d1737df2a8f7962ed86c03fb78baa5a8",
       "thumbnail_url": null,
-      "article_hash": "1905d4a1daaef502149642821112b45e8ae3a5de207562de6f65d1d3050f2ea4",
+      "article_hash": "dd446ba2d183de63c162129f411d640a016df36cdc55945d3037006b231fa97b",
       "notification_hash": "f012b4ff2f44b3213ba9c22e544885471915497d8cd81ff2d9c5f71a550ac7d9"
     },
     {
@@ -660,11 +660,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/1500005292701-How-to-Access-an-Age-Restricted-Server-FAQ",
       "locale": "en-us",
       "created_at": "2021-03-29T22:55:05Z",
-      "updated_at": "2026-12-22T12:37:39Z",
+      "updated_at": "2026-12-22T12:48:06Z",
       "published_at": null,
       "body_hash": "729dc4c5ccf52b20c9809fa0b9bf0d845ec4adfa4b2b7c870bdca2b1195d117b",
       "thumbnail_url": null,
-      "article_hash": "ee96f936a21b2c0d91ef494cf32c2b685fb3cd9d66a4355565f72991c95647cc",
+      "article_hash": "ee9277f85586c30d21400b6451afc4b813ea8d3f297172e90aa36406d17abf2d",
       "notification_hash": "32023a471f64f6628845598bfbcedd57f039990571e5ec6e844c0c44cc4d3477"
     },
     {
@@ -959,11 +959,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/18210965981847-Discord-Warning-System",
       "locale": "en-us",
       "created_at": "2023-10-12T01:36:18Z",
-      "updated_at": "2026-12-22T12:28:34Z",
+      "updated_at": "2026-12-22T12:44:24Z",
       "published_at": null,
       "body_hash": "85f82ee2f081af6809cca0c9958d0a88e57729ff1c0ad4c20e419bf088138d18",
       "thumbnail_url": null,
-      "article_hash": "29d54dcd485bdd0c9fe4db289a55dc07535cb94633299b9ff8f92b5809379384",
+      "article_hash": "b5415fd2ec261a09862ca37549252c8d44f35f1b38906009336550d60d86a381",
       "notification_hash": "2a3ccc493ee2e1068ffaeb9c499c98223e337068066afa07cbf1246d126d3971"
     },
     {
@@ -985,11 +985,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/18210995019671-Discord-Sensitive-Content-Filters",
       "locale": "en-us",
       "created_at": "2023-10-12T01:40:51Z",
-      "updated_at": "2026-12-22T12:32:51Z",
+      "updated_at": "2026-12-22T12:39:48Z",
       "published_at": null,
       "body_hash": "0e4a35f8b332cdc32ffd2648f54252a173114ee4dce2e208fe2488a6054bb39b",
       "thumbnail_url": null,
-      "article_hash": "b510a3cadcf6d3ac9854a2fb776dce6487c16d4868f67986c01f73d1f68caa7a",
+      "article_hash": "07ca64504551ff396611374440177c530a4a709218edcac46eea72374e4234df",
       "notification_hash": "716eecda1b9476270980330f8759b2c5edbfc6b1b5afe4f0927238b57e9014b1"
     },
     {
@@ -1180,11 +1180,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/205093487-How-do-I-enable-my-mic-in-Chrome",
       "locale": "en-us",
       "created_at": "2015-03-17T20:07:59Z",
-      "updated_at": "2026-12-22T12:31:35Z",
+      "updated_at": "2026-12-22T12:39:57Z",
       "published_at": null,
       "body_hash": "58d135e5008eca277f083446e484c6562739d6219001c24986eb7fb7ed182b9e",
       "thumbnail_url": null,
-      "article_hash": "5801ce122858c5305cb8ea693d9dff69dda9194ab7068ecc0b6b415bbe3aa048",
+      "article_hash": "77e35c9becdb4ed4d13d08cf40aa82bd50c5494f2fa16647cba1576a7c85ef1b",
       "notification_hash": "858695cb40cdf24e0bd1b097365c78aa11f6053a653fb07195c730f84504fc36"
     },
     {
@@ -1570,11 +1570,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/213219267-Resending-Verification-Email",
       "locale": "en-us",
       "created_at": "2015-10-28T15:20:15Z",
-      "updated_at": "2026-12-22T11:46:15Z",
+      "updated_at": "2026-12-22T12:41:24Z",
       "published_at": null,
       "body_hash": "88037b45af2cdea3621d76f3d9bf0f0a1b3e3473c3d5cd30ee5070eda5e2f1f5",
       "thumbnail_url": null,
-      "article_hash": "5e6a468ef42434c024542d641187256e6117c3fb99eab349451d6697ffda7af3",
+      "article_hash": "a5017e69bb7b229f390fbbffde6d3e78c8574c67b7f811072549024619abf601",
       "notification_hash": "e932c4ad803b684da6bd1361dffc40105ef9dcbdafc3f4e2ba052b4e38ffc35a"
     },
     {
@@ -1661,11 +1661,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/213595197-How-do-I-delete-a-server",
       "locale": "en-us",
       "created_at": "2015-11-05T20:35:10Z",
-      "updated_at": "2026-12-21T13:58:47Z",
+      "updated_at": "2026-12-22T12:41:37Z",
       "published_at": null,
       "body_hash": "3cf481c8543e1a969b826208ca0f9832a8837ce3b7902fac0b05412c5ae7a2d4",
       "thumbnail_url": null,
-      "article_hash": "b87e3e0343466a1f5209a6ad56a01aeaef18ef83325b2ddb48587ef529b9ad0d",
+      "article_hash": "fc953a2e259cf563cbe6242071c151d9c63d70373bfbf6732f18a6ce98ff590e",
       "notification_hash": "d32e6c388a05b714fbc5237342fe80d5db0b08530a3c92a3734e1c7debcba03f"
     },
     {
@@ -1700,11 +1700,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/214925018-Where-d-my-Audio-Input-go-Various-Voice-Issues",
       "locale": "en-us",
       "created_at": "2015-12-11T04:55:42Z",
-      "updated_at": "2026-12-22T12:10:27Z",
+      "updated_at": "2026-12-22T12:43:56Z",
       "published_at": null,
       "body_hash": "c96aac0f1ef89cbc26b14b04d48b280e48798068ccb40d7dad9b59e8d7c7bb33",
       "thumbnail_url": null,
-      "article_hash": "3fd6a08eeba8e96d66983de3a96951c05564679c55f97d5e6791e8967b61efb7",
+      "article_hash": "9e4b20792ca78f34b3c227781b4c2c8a385e04a4c832def5200c27152ba1928f",
       "notification_hash": "abaeadcc4504d93aa5dc9a1c824a609dc0a66933bfc636174cfbb3749463e8b4"
     },
     {
@@ -1882,11 +1882,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/218410947-How-to-Reset-or-Change-Your-Forgotten-Password-on-Discord",
       "locale": "en-us",
       "created_at": "2016-03-29T22:39:24Z",
-      "updated_at": "2026-12-22T12:21:51Z",
+      "updated_at": "2026-12-22T12:43:50Z",
       "published_at": null,
       "body_hash": "b06682b3d9ea779eea38776e3612d5fa7bab1e109dfd33e66d733d5ddf0509aa",
       "thumbnail_url": null,
-      "article_hash": "0a9bcab66e2f74b518bd2d1ac23f46398f902cee29e3cbbd5442a465f93c5580",
+      "article_hash": "c555861432c39e690e706eb94f34bfc81cd8a4ee1843066dd8edba33f0baacd7",
       "notification_hash": "a3d995a03c0f833feb14016bd762d72474966e49e12200e4370bfa8e989a3614"
     },
     {
@@ -2558,11 +2558,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/26680694104215-How-to-Fix-Phone-Errors-on-Discord",
       "locale": "en-us",
       "created_at": "2024-09-27T20:04:46Z",
-      "updated_at": "2026-12-22T12:34:53Z",
+      "updated_at": "2026-12-22T12:47:04Z",
       "published_at": null,
       "body_hash": "7a85d369e28de24e233e156c21dcd9610aef9efa126d2d85471e2ace495e5512",
       "thumbnail_url": null,
-      "article_hash": "fddca87dfcfbd63476c0b528f4cb4861c4ac2e23c8391a0556e3963c6de98679",
+      "article_hash": "02cb36b420a67bdc10aa273fd0d3c6c6c71879f7c3d86ea82dec77d026ad3d92",
       "notification_hash": "e8611bc139ce65d8d18ba12a3020315febaa12e4551bfe2837dc7c30cac7983b"
     },
     {
@@ -2675,11 +2675,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/27893392334359-How-Games-Integrate-Discord-Powered-Features",
       "locale": "en-us",
       "created_at": "2024-11-18T21:48:12Z",
-      "updated_at": "2026-12-22T12:23:29Z",
+      "updated_at": "2026-12-22T12:41:07Z",
       "published_at": null,
       "body_hash": "590b01b8f8901b2a328225773ad21fe426b41f3e03d4bc6334e51f8e195f506e",
       "thumbnail_url": null,
-      "article_hash": "f391615c7d48d08a21533785897aecceef9b65aed647c4c8990007fbd810245d",
+      "article_hash": "d5389774f8d7ab2bffa591a95c0f51325b145cef5097b708e0c06bb6f52e0d4d",
       "notification_hash": "c0347ae2bf8ee777c8eafb740d2e4a349e2124d48c244be46cd6a0a015429169"
     },
     {
@@ -3195,11 +3195,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/32557375603479-Discord-Login-Email-Troubleshooting-Guide",
       "locale": "en-us",
       "created_at": "2025-06-03T16:38:08Z",
-      "updated_at": "2026-12-22T12:20:31Z",
+      "updated_at": "2026-12-22T12:43:09Z",
       "published_at": null,
       "body_hash": "89993a67fd4b38d79ae9890ba6bd65a12c8cd8114b8662c98b25929d830bb663",
       "thumbnail_url": null,
-      "article_hash": "14babe90378102fa815ad0f09bb49e3d37949510911e74b991c02e14a2fe2896",
+      "article_hash": "d08c7248c5786defe0fefe9852cee8448002b07ab07d281d573281e345b9e6df",
       "notification_hash": "919b3b3ccfdaf6767590d8842315b72931e4726f48a4115ae2e4986226afd113"
     },
     {
@@ -3273,11 +3273,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/33024730106775-How-to-Reset-Your-Discord-Password-Video-Tutorial",
       "locale": "en-us",
       "created_at": "2025-06-24T18:21:50Z",
-      "updated_at": "2026-12-22T11:23:43Z",
+      "updated_at": "2026-12-22T12:45:12Z",
       "published_at": null,
       "body_hash": "919df883e4b9949d2e43d29ced2ff69ff56c42ac5649f9948146aa2f3593eef9",
       "thumbnail_url": null,
-      "article_hash": "80c3b8ee573a0663ef972cd0fdac9643c99060c728f256a4e1268fa6cef2a5a5",
+      "article_hash": "131747dbd529a42b5d765c9449a650c2042d4d991eca96dd5a3ec3eabfddc1c7",
       "notification_hash": "2a80ffc742669743677ede60572e498b348c7c7f6890eba4cde366c3acaa33a0"
     },
     {
@@ -3663,11 +3663,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/35714463749015-How-to-Submit-a-Support-Ticket-to-Discord",
       "locale": "en-us",
       "created_at": "2025-10-17T21:29:26Z",
-      "updated_at": "2026-12-22T12:29:45Z",
+      "updated_at": "2026-12-22T12:40:47Z",
       "published_at": null,
       "body_hash": "9fb3f14daa6184f78f31673102e4dde9221ad8564d5476425a34295e94a4c50b",
       "thumbnail_url": null,
-      "article_hash": "f6051a97b7713a6775885a95f86f787fc13c3d0f2dd59926a75345264e4f5d76",
+      "article_hash": "a618b94f7ab67be712c10f96c1b1686724efd8e00f1b2b0dd8039d1ff4805cb9",
       "notification_hash": "dd3ede95d45f47e6701c0d953b05609e69bcd8f5c86de6fa4fd18d4fbe62ce0e"
     },
     {
@@ -3767,11 +3767,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360001556852-Invalid-Invite-Links",
       "locale": "en-us",
       "created_at": "2018-03-08T19:29:03Z",
-      "updated_at": "2026-12-22T12:28:05Z",
+      "updated_at": "2026-12-22T12:42:04Z",
       "published_at": null,
       "body_hash": "f0cf2042df78789fc77c2f17b3a668b07b7fa024f4c9a79eb36855d29a12ab02",
       "thumbnail_url": null,
-      "article_hash": "83a9a19f225d655ce7165a6e96d51938df38437b95da9b8f09bf618ebefaeda2",
+      "article_hash": "339bf5b6593378b69ace1a241f1d182b81057dd15f8d9833b4941735c780e786",
       "notification_hash": "5da523cd719709d3eefce4436185bfc81153e8fbe6452d9a28d41abfb4538c8f"
     },
     {
@@ -4300,11 +4300,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360035675191-Discord-Testing-Clients",
       "locale": "en-us",
       "created_at": "2019-10-29T23:24:20Z",
-      "updated_at": "2026-12-21T19:44:33Z",
+      "updated_at": "2026-12-22T12:41:49Z",
       "published_at": null,
       "body_hash": "d9edf6c841981aa4f6679c9c5609530ece1ec89943a98b757179418176c62bce",
       "thumbnail_url": null,
-      "article_hash": "1d3ea59c11b2021dc5c01f5c2d4b54c8e84021985760d0fa94eabef79eb5de6f",
+      "article_hash": "3709d38f6cf7bca0c1d05700b0d05b99727d5e585bf9c32456200dfd7f4ad2cd",
       "notification_hash": "58c0a4ae4961e6856379cc4e5ef32de26685bda8ffb9f5ed376b18d9d6a9cfbe"
     },
     {
@@ -4469,11 +4469,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360040724612-Why-is-Discord-asking-for-my-birthday",
       "locale": "en-us",
       "created_at": "2020-03-19T00:18:15Z",
-      "updated_at": "2026-12-22T12:37:34Z",
+      "updated_at": "2026-12-22T12:48:22Z",
       "published_at": null,
       "body_hash": "cc4ca42bdb1a8b9a1ac21477872d70c2459a6bb821c4ae5c6ba9b7eeb8d8828f",
       "thumbnail_url": null,
-      "article_hash": "9acad3552a53de662086a639aad39eec656baf2e217b31f19d85ec1352e49cb5",
+      "article_hash": "19e87f6e41af9569e1a58b7b8b851990208f0347f74f1e4dfe119a5e0fded9eb",
       "notification_hash": "49a54ae8a493bfcc8b70f079d01637d364dea839aa9abd0976488959b728927f"
     },
     {
@@ -4703,11 +4703,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360045138571-Beginner-s-Guide-to-Discord",
       "locale": "en-us",
       "created_at": "2020-06-17T23:10:19Z",
-      "updated_at": "2026-12-22T12:24:58Z",
+      "updated_at": "2026-12-22T12:44:52Z",
       "published_at": null,
       "body_hash": "773abe95081e99591f40172f0b5eedc8a5fc4e1ee9ef09a96593b6822b13f8a4",
       "thumbnail_url": null,
-      "article_hash": "b39abfdebddb97223e974bd012b0481db5263a08baed218f9a8ddd912d78509d",
+      "article_hash": "c2acf36d17cc34ba5a6bac78de8b66430a38e7706aee942131d701b27c8f7855",
       "notification_hash": "be3723d109b3bf6a2021f893c319ddc5c37234064b7b45cd3f41f9d0fd33c201"
     },
     {
@@ -4859,11 +4859,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360057027354-How-to-Log-In-to-your-Discord-Account",
       "locale": "en-us",
       "created_at": "2020-11-10T01:47:53Z",
-      "updated_at": "2026-12-22T10:11:29Z",
+      "updated_at": "2026-12-22T12:46:43Z",
       "published_at": null,
       "body_hash": "5acd88a584629aae6c757bb5a9997e02057b959ca95634772cc6aee9f7bde404",
       "thumbnail_url": null,
-      "article_hash": "8248bee34c711fe315d382a1bcf1e16e19165dec11fbae30c47dda84a63bb33f",
+      "article_hash": "d58a2b939fe016d28a1851bcea1c14d1aa05bdb361bd5a8f2712bc52d1ac320e",
       "notification_hash": "cc6b8777d27e7c9e12697756dc30a8816da812c71078722fa094858202baefd4"
     },
     {
@@ -4911,11 +4911,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360060145013-Why-isn-t-my-DM-going-through",
       "locale": "en-us",
       "created_at": "2020-11-30T20:42:12Z",
-      "updated_at": "2026-12-22T12:37:23Z",
+      "updated_at": "2026-12-22T12:48:13Z",
       "published_at": null,
       "body_hash": "a7e45f1de6aa0f19438bf0109fbda3bcfc974b824b995d82661869e54d31b01d",
       "thumbnail_url": null,
-      "article_hash": "49d836aa72b0605ef69be2490e8d387c8b3744d31db9649585c79b603a062c21",
+      "article_hash": "66b08582ea1f52e07d6437a6fd9cb223ea75d23a4b57c5df1992d564473527be",
       "notification_hash": "f117151576d2ab1c86d4e49a8126b5df14fa1b0ed428e03b57ef5cee8f27fbcd"
     },
     {
@@ -6172,11 +6172,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/4413305239191-Time-Out-FAQ",
       "locale": "en-us",
       "created_at": "2021-11-16T18:53:10Z",
-      "updated_at": "2026-12-22T11:46:22Z",
+      "updated_at": "2026-12-22T12:43:54Z",
       "published_at": null,
       "body_hash": "8455537b468046ca4e20465a14e14a2429cf6b86a6e7a85607be4b7908b2776a",
       "thumbnail_url": null,
-      "article_hash": "8376068494228216383a6bacd48e6b13dae0f1fcc36311c4b0993182453dc80e",
+      "article_hash": "05d04bef4e9471331eb14aadd5c34ce5325e026f8f78da6db7067fc769d7abde",
       "notification_hash": "085fb7b5ca6de332d9d8b650d00b773ed41976fed6e7fd30799f2d7ddd671e75"
     },
     {
@@ -6302,11 +6302,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/4423385681175-How-to-Change-your-Discord-Account-s-Email",
       "locale": "en-us",
       "created_at": "2022-02-10T23:26:28Z",
-      "updated_at": "2026-12-22T10:34:36Z",
+      "updated_at": "2026-12-22T12:42:53Z",
       "published_at": null,
       "body_hash": "659ff7856fa40cc7f86b5d009cfd6066413ff4a19c6b4747d183010e095181b5",
       "thumbnail_url": null,
-      "article_hash": "a0ba9551ce6ad4751b400a7143a82b6dc64028103ecb8e255b06b4d0c910c6c3",
+      "article_hash": "b64180ea166884e0112fcf23aa8be893e4c831f26480e2d1f02078aa0f8e9364",
       "notification_hash": "acb2de7156bf44f95541eda8f4873c624b18ceefd7c5267d0e06bc225617e130"
     },
     {
@@ -6770,11 +6770,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/6181726888215-How-to-Verify-Your-Discord-Account",
       "locale": "en-us",
       "created_at": "2022-05-18T23:56:20Z",
-      "updated_at": "2026-12-22T12:34:08Z",
+      "updated_at": "2026-12-22T12:43:52Z",
       "published_at": null,
       "body_hash": "e2551eeed3a28799127a655ee83ccb0f9f7bcfbe6a977f4f0c0458e328b2be17",
       "thumbnail_url": null,
-      "article_hash": "305bd0f32fb308bc39e70906d3c1934ba14fc13f6274bb340a2b1221aca3e6f1",
+      "article_hash": "d728b964af1d170050eb73884eae43f252a1c34f7198601c9c7e7b85167cbe6e",
       "notification_hash": "92b1e7256d510968afcaf61b8ac8a9332ba9127662e670b47e81f14ff11943ec"
     },
     {
