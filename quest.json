@@ -47293,5 +47293,461 @@
       "button_label": "Learn More",
       "subtitle": "Solo en cines 01 de enero."
     }
+  },
+  {
+  "id": "1580666933488124146",
+  "config_version": 2,
+  "starts_at": "2026-12-21T18:00:00+00:00",
+  "expires_at": "2027-01-01T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://geni.us/rpsp202612",
+    "id": "545364944258990091",
+    "name": "Discord"
+  },
+  "assets": {
+    "hero": "quests/1580666933488124146/1582814012142391477.jpg",
+    "hero_video": "quests/1580666933488124146/1582814127636746511_720.mp4",
+    "quest_bar_hero_blurhash": "TRgKCoAQkox3tqdXJS8toKQ=",
+    "quest_bar_hero": "quests/1580666933488124146/1582814012142391477.jpg",
+    "quest_bar_hero_video": "quests/1580666933488124146/1582814127636746511_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1580666933488124146/1582813881473040414.png",
+    "game_tile_dark": "quests/1580666933488124146/1582813881573572658.png",
+    "logotype_light": "quests/1580666933488124146/1582813881376579736.png",
+    "logotype_dark": "quests/1580666933488124146/1582813881590620393.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Sensei Pro and Rival Pro",
+    "game_title": "Ultra Wideband for Insane Performance - Shop Now",
+    "game_publisher": "SteelSeries"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "WATCH_VIDEO": {
+        "type": "WATCH_VIDEO",
+        "target": 92,
+        "assets": {
+          "video": {
+            "url": "quests/1580666933488124146/1582817284194304020_1080.mp4",
+            "width": 3840,
+            "height": 2160,
+            "thumbnail": "quests/1580666933488124146/1582813881150214325.png"
+          },
+          "video_low_res": {
+            "url": "quests/1580666933488124146/1582817284194304020_720.mp4",
+            "width": 3840,
+            "height": 2160,
+            "thumbnail": "quests/1580666933488124146/1582813881150214325.png"
+          },
+          "video_hls": {
+            "url": "quests/1580666933488124146/1582817284194304020.m3u8",
+            "width": 3840,
+            "height": 2160,
+            "thumbnail": "quests/1580666933488124146/1582813881150214325.png"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      },
+      "WATCH_VIDEO_ON_MOBILE": {
+        "type": "WATCH_VIDEO_ON_MOBILE",
+        "target": 92,
+        "assets": {
+          "video": {
+            "url": "quests/1580666933488124146/1582814613882273802_1080.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1580666933488124146/1582813881150214325.png"
+          },
+          "video_low_res": {
+            "url": "quests/1580666933488124146/1582814613882273802_720.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1580666933488124146/1582813881150214325.png"
+          },
+          "video_hls": {
+            "url": "quests/1580666933488124146/1582814613882273802.m3u8",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1580666933488124146/1582813881150214325.png"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "200 Orbs",
+          "name_with_article": "200 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 200,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://geni.us/rpsp202612",
+    "button_label": "Buy Now",
+    "subtitle": "Ultra Wideband for Insane Performance - Shop Now"
   }
+},
+  {
+  "id": "1583097137674068029",
+  "config_version": 2,
+  "starts_at": "2026-12-21T18:00:00+00:00",
+  "expires_at": "2026-12-28T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.dreamgames.com/games/royal-kingdom",
+    "id": "545364944258990091",
+    "name": "Discord"
+  },
+  "assets": {
+    "hero": "quests/1578413536315441232/1580572301617922229.jpg",
+    "quest_bar_hero_blurhash": "GikKHIK/oKR4iIdMtnmGhk9g9g==",
+    "quest_bar_hero": "quests/1583097137674068029/1583098312465059881.jpg",
+    "quest_bar_hero_video": "quests/1583097137674068029/1583098452689035338_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1578413536315441232/1578432380396380220.png",
+    "game_tile_dark": "quests/1578413536315441232/1578432380396380220.png",
+    "logotype_light": "quests/1578413536315441232/1578432534314881044.png",
+    "logotype_dark": "quests/1578413536315441232/1578432534314881044.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Royal Kingdom",
+    "game_title": "Royal Kingdom",
+    "game_publisher": "Dream Games"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "WATCH_VIDEO_ON_MOBILE": {
+        "type": "WATCH_VIDEO_ON_MOBILE",
+        "target": 58,
+        "assets": {
+          "video": {
+            "url": "quests/1583097137674068029/1583098312574107698_1080.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+          },
+          "video_low_res": {
+            "url": "quests/1583097137674068029/1583098312574107698_720.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+          },
+          "video_hls": {
+            "url": "quests/1583097137674068029/1583098312574107698.m3u8",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "200 Orbs",
+          "name_with_article": "200 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 200,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "android": {
+      "android_app_id": "com.dreamgames.royalkingdom"
+    },
+    "ios": {
+      "ios_app_id": "1606549505"
+    },
+    "link": "https://www.dreamgames.com/games/royal-kingdom",
+    "button_label": "Install"
+  }
+},
+  {
+  "id": "1582767855588610139",
+  "config_version": 2,
+  "starts_at": "2026-12-21T18:00:00+00:00",
+  "expires_at": "2026-12-26T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://ubi.li/4Qvo5",
+    "id": "1242326083647442984",
+    "name": "The Crew: Motorfest"
+  },
+  "assets": {
+    "hero": "quests/1582767855588610139/1582786228976095262.jpg",
+    "hero_video": "quests/1582767855588610139/1582786131953717359_720.mp4",
+    "quest_bar_hero_blurhash": "XrcJJIiOKHd/hmd2iWSkYFMJZw==",
+    "quest_bar_hero": "quests/1582767855588610139/1582786305375604808.jpg",
+    "quest_bar_hero_video": "quests/1582767855588610139/1582786131953717359_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1582767855588610139/1582785985312334006.jpg",
+    "game_tile_dark": "quests/1582767855588610139/1582785985312334006.jpg",
+    "logotype_light": "quests/1582767855588610139/1582785954358370434.png",
+    "logotype_dark": "quests/1582767855588610139/1582785954127810731.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Welcome to Motorfest!",
+    "game_title": "The Crew Motorfest",
+    "game_publisher": "Ubisoft"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "WATCH_VIDEO": {
+        "type": "WATCH_VIDEO",
+        "target": 99,
+        "assets": {
+          "video": {
+            "url": "quests/1582767855588610139/1582786016807354419_1080.mp4",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1582767855588610139/1582785985274716313.jpg",
+            "caption": "quests/1582767855588610139/1582786017012748369.vtt"
+          },
+          "video_low_res": {
+            "url": "quests/1582767855588610139/1582786016807354419_720.mp4",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1582767855588610139/1582785985274716313.jpg",
+            "caption": "quests/1582767855588610139/1582786017012748369.vtt"
+          },
+          "video_hls": {
+            "url": "quests/1582767855588610139/1582786016807354419.m3u8",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1582767855588610139/1582785985274716313.jpg",
+            "caption": "quests/1582767855588610139/1582786017012748369.vtt"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      },
+      "WATCH_VIDEO_ON_MOBILE": {
+        "type": "WATCH_VIDEO_ON_MOBILE",
+        "target": 99,
+        "assets": {
+          "video": {
+            "url": "quests/1582767855588610139/1582786836244205599_1080.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1582767855588610139/1582785985274716313.jpg",
+            "caption": "quests/1582767855588610139/1582786017012748369.vtt"
+          },
+          "video_low_res": {
+            "url": "quests/1582767855588610139/1582786836244205599_720.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1582767855588610139/1582785985274716313.jpg",
+            "caption": "quests/1582767855588610139/1582786017012748369.vtt"
+          },
+          "video_hls": {
+            "url": "quests/1582767855588610139/1582786836244205599.m3u8",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1582767855588610139/1582785985274716313.jpg",
+            "caption": "quests/1582767855588610139/1582786017012748369.vtt"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "200 Orbs",
+          "name_with_article": "200 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 200,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-01-25T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://ubi.li/4Qvo5",
+    "button_label": "Buy Now"
+  }
+},{
+  "id": "1578221554142285997",
+  "config_version": 2,
+  "starts_at": "2026-12-21T18:00:00+00:00",
+  "expires_at": "2027-01-04T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://artificial.movie/",
+    "id": "545364944258990091",
+    "name": "Discord"
+  },
+  "assets": {
+    "hero": "quests/1578221554142285997/1583184788049760317.jpg",
+    "quest_bar_hero_blurhash": "khcKEoQvhGq+iJiJw3s/6vo=",
+    "quest_bar_hero": "quests/1578221554142285997/1583184788049760317.jpg",
+    "quest_bar_hero_video": "quests/1578221554142285997/1583185319854088202.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1578221554142285997/1583184882945884241.png",
+    "game_tile_dark": "quests/1578221554142285997/1583184883172384930.png",
+    "logotype_light": "quests/1578221554142285997/1583184858782498816.png",
+    "logotype_dark": "quests/1578221554142285997/1583184858660737155.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Artificial",
+    "game_title": "In select theaters Christmas Day, everywhere Jan 8.",
+    "game_publisher": "NEON"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "WATCH_VIDEO": {
+        "type": "WATCH_VIDEO",
+        "target": 124,
+        "assets": {
+          "video": {
+            "url": "quests/1578221554142285997/1583184787827326986_1080.mp4",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
+          },
+          "video_low_res": {
+            "url": "quests/1578221554142285997/1583184787827326986_720.mp4",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
+          },
+          "video_hls": {
+            "url": "quests/1578221554142285997/1583184787827326986.m3u8",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      },
+      "WATCH_VIDEO_ON_MOBILE": {
+        "type": "WATCH_VIDEO_ON_MOBILE",
+        "target": 124,
+        "assets": {
+          "video": {
+            "url": "quests/1578221554142285997/1583201986956759181_1080.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
+          },
+          "video_low_res": {
+            "url": "quests/1578221554142285997/1583201986956759181_720.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
+          },
+          "video_hls": {
+            "url": "quests/1578221554142285997/1583201986956759181.m3u8",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "200 Orbs",
+          "name_with_article": "200 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 200,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-02-03T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://artificial.movie/",
+    "button_label": "Get Tickets",
+    "subtitle": "In select theaters Christmas Day, everywhere Jan 8."
+  }
+}
 ]
