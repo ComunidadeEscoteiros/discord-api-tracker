@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "support",
-  "generated_at": "2026-12-23T01:24:20.418Z",
+  "generated_at": "2026-12-23T01:38:45.171Z",
   "total": 539,
   "articles": [
     {
@@ -218,11 +218,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/115001221072-How-to-Recover-Your-Discord-Account-When-Locked-Out-of-Multi-Factor-Authentication-MFA",
       "locale": "en-us",
       "created_at": "2017-08-22T01:07:34Z",
-      "updated_at": "2026-12-23T01:22:00Z",
+      "updated_at": "2026-12-23T01:30:20Z",
       "published_at": null,
       "body_hash": "da7c738e53bd674dd1ffee9482ddf25e6a132eab9091a28e5d137d61a81b97aa",
       "thumbnail_url": null,
-      "article_hash": "4fd82e94230e04863bae067ff0153fc264bb109fde2341b865510cb0b0cca535",
+      "article_hash": "88961fafc5c1c5a78ea8884a8e45e50ce6a54f50c0af11d1fc8d328609c7541f",
       "notification_hash": "d96901eb6edd42d5bf9270f88bc6c36b2a1bdd6508bc3ea98776c9fba276afad"
     },
     {
@@ -335,11 +335,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/115002872212-Spotify-Auto-Pause",
       "locale": "en-us",
       "created_at": "2017-11-20T21:16:48Z",
-      "updated_at": "2026-12-23T01:04:31Z",
+      "updated_at": "2026-12-23T01:31:53Z",
       "published_at": null,
       "body_hash": "39042354daaf7126c668ad87bc1256f041b02d8bb5c81912f30d584031abf325",
       "thumbnail_url": null,
-      "article_hash": "005336c03d32217d64d2d3e020f5702b301506785fb6e6d9903249fc1e9c6069",
+      "article_hash": "76442ded7cd1ec1a830bcf01e87f71005ac15e7978beefdf57d1df662d616dfb",
       "notification_hash": "dd5d6e92bc63f8bb0c958d542c6245c7ab30e95966489f680de18a147d38fd55"
     },
     {
@@ -660,11 +660,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/1500005292701-How-to-Access-an-Age-Restricted-Server-FAQ",
       "locale": "en-us",
       "created_at": "2021-03-29T22:55:05Z",
-      "updated_at": "2026-12-23T01:12:05Z",
+      "updated_at": "2026-12-23T01:35:21Z",
       "published_at": null,
       "body_hash": "729dc4c5ccf52b20c9809fa0b9bf0d845ec4adfa4b2b7c870bdca2b1195d117b",
       "thumbnail_url": null,
-      "article_hash": "88cf8df2c4934f94b32309f21bd7392da72786e94c380ff8da6fee2c94c09953",
+      "article_hash": "119dcd047c1bcbad943cb4bf3145244bf8b351c0b293d1c276b9382a72940b9e",
       "notification_hash": "32023a471f64f6628845598bfbcedd57f039990571e5ec6e844c0c44cc4d3477"
     },
     {
@@ -959,11 +959,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/18210965981847-Discord-Warning-System",
       "locale": "en-us",
       "created_at": "2023-10-12T01:36:18Z",
-      "updated_at": "2026-12-23T01:11:28Z",
+      "updated_at": "2026-12-23T01:32:08Z",
       "published_at": null,
       "body_hash": "85f82ee2f081af6809cca0c9958d0a88e57729ff1c0ad4c20e419bf088138d18",
       "thumbnail_url": null,
-      "article_hash": "f4751581b9a0b3db51593718ae9b6d1f968d2b96b4bfb5691a81d06cca072760",
+      "article_hash": "4f74e48c05ea8bf49e465374ca4af79b1cd4f9a455d4d9acfc73a81f3e877378",
       "notification_hash": "2a3ccc493ee2e1068ffaeb9c499c98223e337068066afa07cbf1246d126d3971"
     },
     {
@@ -972,11 +972,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/18210977897239-Discord-Safety-Alerts",
       "locale": "en-us",
       "created_at": "2023-10-12T01:38:10Z",
-      "updated_at": "2026-12-22T15:57:38Z",
+      "updated_at": "2026-12-23T01:32:45Z",
       "published_at": null,
       "body_hash": "e63ced0652254ee282d2dc468f35bc67837462ef9c667be0230c707ed30f106e",
       "thumbnail_url": null,
-      "article_hash": "90403becb57b505fef5cd4be3ff358b82c5d7ea4238747d5ae0208d5e9aa8cab",
+      "article_hash": "4ff731c744b29b2739ef0350fe95c395764efe59e320c9239fde80c3c93473e4",
       "notification_hash": "9d0d31ed0f2baf893f3240afcf4cfdf0b117efda14e277dc0659a80143e6c4f4"
     },
     {
@@ -985,11 +985,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/18210995019671-Discord-Sensitive-Content-Filters",
       "locale": "en-us",
       "created_at": "2023-10-12T01:40:51Z",
-      "updated_at": "2026-12-23T01:16:29Z",
+      "updated_at": "2026-12-23T01:30:17Z",
       "published_at": null,
       "body_hash": "0e4a35f8b332cdc32ffd2648f54252a173114ee4dce2e208fe2488a6054bb39b",
       "thumbnail_url": null,
-      "article_hash": "67727e2231d0d5fb644f03a0e3d4c27b55c984347a7686d7852bf044311008b3",
+      "article_hash": "56887be6521cedaa8bec277948eb349cf5ee06e9942e6112209a8394491c0e21",
       "notification_hash": "716eecda1b9476270980330f8759b2c5edbfc6b1b5afe4f0927238b57e9014b1"
     },
     {
@@ -1180,11 +1180,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/205093487-How-do-I-enable-my-mic-in-Chrome",
       "locale": "en-us",
       "created_at": "2015-03-17T20:07:59Z",
-      "updated_at": "2026-12-23T01:21:14Z",
+      "updated_at": "2026-12-23T01:34:23Z",
       "published_at": null,
       "body_hash": "58d135e5008eca277f083446e484c6562739d6219001c24986eb7fb7ed182b9e",
       "thumbnail_url": null,
-      "article_hash": "d1ab22338c5ef6f011d658a67f5bd1cc72160806946658937bdaad59ebea9675",
+      "article_hash": "236c6451e7b42d4523216af2b22bece52011659642a65213016344410a8b7b5d",
       "notification_hash": "858695cb40cdf24e0bd1b097365c78aa11f6053a653fb07195c730f84504fc36"
     },
     {
@@ -1882,11 +1882,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/218410947-How-to-Reset-or-Change-Your-Forgotten-Password-on-Discord",
       "locale": "en-us",
       "created_at": "2016-03-29T22:39:24Z",
-      "updated_at": "2026-12-23T00:49:07Z",
+      "updated_at": "2026-12-23T01:28:22Z",
       "published_at": null,
       "body_hash": "b06682b3d9ea779eea38776e3612d5fa7bab1e109dfd33e66d733d5ddf0509aa",
       "thumbnail_url": null,
-      "article_hash": "4de6be4d4dd4ef43934f85b85e58c33a7537dc65838a14727553e592d4a9b661",
+      "article_hash": "469add95548f727d889a0e3c042808394d1fd0f3a7d981b9a9551a8a2ca3d032",
       "notification_hash": "a3d995a03c0f833feb14016bd762d72474966e49e12200e4370bfa8e989a3614"
     },
     {
@@ -1960,11 +1960,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/219576828-Setting-up-Multi-Factor-Authentication",
       "locale": "en-us",
       "created_at": "2016-05-26T17:18:00Z",
-      "updated_at": "2026-12-23T00:44:55Z",
+      "updated_at": "2026-12-23T01:31:01Z",
       "published_at": null,
       "body_hash": "7827fd46ad5c91aa8a3fc7999bb734bde1304360348d86f4d7b9bec6601294bb",
       "thumbnail_url": null,
-      "article_hash": "a06c120777edabb90b3882b58d9948476bdcbd4eb872d2705c1368b17f5ff8dd",
+      "article_hash": "13cffa77a5512f09b651dcd4d108a3ebad4ea816f0e36daf044abfdac8f08583",
       "notification_hash": "11b7d804967c62996b63577348c6ea3b9038f8f6935c958bc20f32aad6e7439d"
     },
     {
@@ -2012,11 +2012,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/22225542459415-Data-Used-for-Sponsored-Content-on-Discord",
       "locale": "en-us",
       "created_at": "2024-03-20T22:41:58Z",
-      "updated_at": "2026-12-23T00:25:13Z",
+      "updated_at": "2026-12-23T01:25:35Z",
       "published_at": null,
       "body_hash": "a2ca91344fbf77c704984cabe0cbcf42e26f7d77cce6a07cd44c4bd3034038fe",
       "thumbnail_url": null,
-      "article_hash": "0fd6a5e3a98d5755b8563d11d6b6376eb4bec94f71c5ec26a73c29eb568c1766",
+      "article_hash": "4a4d6694ea8278eeae3737c61a06b75a9e06f406be463c9094487d88aab4790b",
       "notification_hash": "5e1db414b8ba2f0953079dd959c8311a6a37424c580ca500c2f811fc5727c0cc"
     },
     {
@@ -3052,11 +3052,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/31623498041623-Discord-Troubleshooting-Guide",
       "locale": "en-us",
       "created_at": "2025-04-23T22:40:33Z",
-      "updated_at": "2026-12-22T22:09:38Z",
+      "updated_at": "2026-12-23T01:36:32Z",
       "published_at": null,
       "body_hash": "fb5e8e608512ed13d42302d9a805f45060b0ff00777bc081038ddb112d3271d2",
       "thumbnail_url": null,
-      "article_hash": "63e570d1cf58d57e3f14479ff60b33d7e4fc192a18af69507734ecf6715f1b96",
+      "article_hash": "adf51ae92f149baadebefc0b44f02bc795559aa50be1754a4beab72748285b89",
       "notification_hash": "fc9742a59d70501865dae8eacd744fd79522c0ad31d0a2c0014b2040a8182684"
     },
     {
@@ -3195,11 +3195,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/32557375603479-Discord-Login-Email-Troubleshooting-Guide",
       "locale": "en-us",
       "created_at": "2025-06-03T16:38:08Z",
-      "updated_at": "2026-12-22T22:32:30Z",
+      "updated_at": "2026-12-23T01:37:50Z",
       "published_at": null,
       "body_hash": "89993a67fd4b38d79ae9890ba6bd65a12c8cd8114b8662c98b25929d830bb663",
       "thumbnail_url": null,
-      "article_hash": "f726b1e333e03895dd725604969f649f2483e9859f82aa6483e6b1e31b7251dc",
+      "article_hash": "f29ad5c0070e8472d057864f0445486c2793f349bcc89002f9e7172f047e7b24",
       "notification_hash": "919b3b3ccfdaf6767590d8842315b72931e4726f48a4115ae2e4986226afd113"
     },
     {
@@ -3624,11 +3624,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/35372187686295-Discord-Cloud-Play-Quests",
       "locale": "en-us",
       "created_at": "2025-10-02T22:55:56Z",
-      "updated_at": "2026-12-22T17:13:35Z",
+      "updated_at": "2026-12-23T01:24:34Z",
       "published_at": null,
       "body_hash": "fb997b6bcbc59fc40f14465a9a6dbfc3ef025a62171b08e57c66fc81d24560f8",
       "thumbnail_url": null,
-      "article_hash": "6fe205ef48b65b9e662fde06a164e86b14106dfe29dce4f95f871653a6aa5d0b",
+      "article_hash": "e10d3173e0f29b275887f7b0669a73fbe9ef141c41e5138256432e14f8ae210c",
       "notification_hash": "049378b8270d80600ae1f53a6ff38eea41b943ba3c37cde87ae5e4ff9a4b7d46"
     },
     {
@@ -4469,11 +4469,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360040724612-Why-is-Discord-asking-for-my-birthday",
       "locale": "en-us",
       "created_at": "2020-03-19T00:18:15Z",
-      "updated_at": "2026-12-23T01:21:37Z",
+      "updated_at": "2026-12-23T01:37:22Z",
       "published_at": null,
       "body_hash": "cc4ca42bdb1a8b9a1ac21477872d70c2459a6bb821c4ae5c6ba9b7eeb8d8828f",
       "thumbnail_url": null,
-      "article_hash": "3d5126b48d0aabfe0f8b2565c1b6ae8c47d05981181d522f95034bd1b4bf4713",
+      "article_hash": "8a9b391a9c8d3fb55ef29dd834a675fe8697b35e21e2e0d943e61d947feabc57",
       "notification_hash": "49a54ae8a493bfcc8b70f079d01637d364dea839aa9abd0976488959b728927f"
     },
     {
@@ -4560,11 +4560,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360041820932-Help-I-m-old-enough-to-use-Discord-in-my-country-but-I-got-locked-out",
       "locale": "en-us",
       "created_at": "2020-04-13T20:57:25Z",
-      "updated_at": "2026-12-23T00:42:42Z",
+      "updated_at": "2026-12-23T01:33:56Z",
       "published_at": null,
       "body_hash": "2b6b7347a34476cbbf7e710542edea18078d8f823eadd2f356ffc55ee6e1acac",
       "thumbnail_url": null,
-      "article_hash": "8ded545bf93091d13c1ff318edf576d1494339b79eda3687fba620623323d5c6",
+      "article_hash": "9076648b3aed0a2445d5fc462aee432a4043c0615847813868515303bd9020d4",
       "notification_hash": "3638648b7e5effc0c6e4a777c7bd133a7db8ddcff96cce8a806b72a105f3b065"
     },
     {
@@ -4703,11 +4703,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360045138571-Beginner-s-Guide-to-Discord",
       "locale": "en-us",
       "created_at": "2020-06-17T23:10:19Z",
-      "updated_at": "2026-12-23T01:02:19Z",
+      "updated_at": "2026-12-23T01:23:55Z",
       "published_at": null,
       "body_hash": "773abe95081e99591f40172f0b5eedc8a5fc4e1ee9ef09a96593b6822b13f8a4",
       "thumbnail_url": null,
-      "article_hash": "da1dd97c0303b4946766ad3c259552a1fb9a28acae3cb137c6ee747dea3bda21",
+      "article_hash": "1da4f3f3ce28fdea29a93720670bedacebaf0386684e529904ab4db808051b6e",
       "notification_hash": "be3723d109b3bf6a2021f893c319ddc5c37234064b7b45cd3f41f9d0fd33c201"
     },
     {
@@ -4911,11 +4911,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/360060145013-Why-isn-t-my-DM-going-through",
       "locale": "en-us",
       "created_at": "2020-11-30T20:42:12Z",
-      "updated_at": "2026-12-23T01:17:25Z",
+      "updated_at": "2026-12-23T01:36:37Z",
       "published_at": null,
       "body_hash": "a7e45f1de6aa0f19438bf0109fbda3bcfc974b824b995d82661869e54d31b01d",
       "thumbnail_url": null,
-      "article_hash": "7e65b563d6f3e5fef0a64e8f58a705ebbfb0d7f1471c0b3b0e4987d1ca78cb31",
+      "article_hash": "f9efce9ccc8d4ab7260736e37c2ecb16052474a03337198ba7dfef150db1aca3",
       "notification_hash": "f117151576d2ab1c86d4e49a8126b5df14fa1b0ed428e03b57ef5cee8f27fbcd"
     },
     {
@@ -5665,11 +5665,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/42653320919447-Getting-the-Right-Experience-for-Your-Age-Group-Find-Your-Region",
       "locale": "en-us",
       "created_at": "2026-08-12T00:49:03Z",
-      "updated_at": "2026-12-22T23:50:04Z",
+      "updated_at": "2026-12-23T01:35:28Z",
       "published_at": null,
       "body_hash": "13ea11838d0245bd3b3c426bbbf0ff4b5869763f63854edfaaadea890cb2c469",
       "thumbnail_url": null,
-      "article_hash": "c92a98eb61844d73f9b0ae52cbaa712f68ea9f7c75507547a3ae6e8330cb2b42",
+      "article_hash": "59c2da595f661640c5c7ccdafce1dd2d8f68c67b6e5d336e6660673c60189c7c",
       "notification_hash": "e14bb6a90963ba3ae07a810c98e39acc34dedc68ea38739439caf6f8305f4f3a"
     },
     {
@@ -6172,11 +6172,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/4413305239191-Time-Out-FAQ",
       "locale": "en-us",
       "created_at": "2021-11-16T18:53:10Z",
-      "updated_at": "2026-12-23T01:02:55Z",
+      "updated_at": "2026-12-23T01:34:09Z",
       "published_at": null,
       "body_hash": "8455537b468046ca4e20465a14e14a2429cf6b86a6e7a85607be4b7908b2776a",
       "thumbnail_url": null,
-      "article_hash": "90f2ec37dfbe378f0d8e0b8646bb29cf7e0845cbf00f94017c26e4e8a18715f0",
+      "article_hash": "a6a978408e64c4bef94d74427598d80fbd33538bf62b636f72dcf4595b8f9e5b",
       "notification_hash": "085fb7b5ca6de332d9d8b650d00b773ed41976fed6e7fd30799f2d7ddd671e75"
     },
     {
@@ -6289,11 +6289,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/4421269296535-AutoMod-FAQ",
       "locale": "en-us",
       "created_at": "2022-02-02T18:05:55Z",
-      "updated_at": "2026-12-22T13:38:32Z",
+      "updated_at": "2026-12-23T01:34:06Z",
       "published_at": null,
       "body_hash": "0c1ca2076d36e88a217aa0369626fe62601963ddc44c940fd3dc30dda06def88",
       "thumbnail_url": null,
-      "article_hash": "f0bc977b1a6325338b2812c3ae627bb18eb8f32a314743fa97f1234771594a9f",
+      "article_hash": "1f99876f0f46bced6247c37022f98a0790677ded88ead1acbc14bc191edec923",
       "notification_hash": "98dbb0544aefec6d4f91eba79d333057d0713f0dfd95d3416e22b2cc8c19c47c"
     },
     {
@@ -6770,11 +6770,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/6181726888215-How-to-Verify-Your-Discord-Account",
       "locale": "en-us",
       "created_at": "2022-05-18T23:56:20Z",
-      "updated_at": "2026-12-23T01:05:17Z",
+      "updated_at": "2026-12-23T01:29:42Z",
       "published_at": null,
       "body_hash": "e2551eeed3a28799127a655ee83ccb0f9f7bcfbe6a977f4f0c0458e328b2be17",
       "thumbnail_url": null,
-      "article_hash": "27f35f4fccdf44277e46a1cc033ff43c8ee03a1cf63e30b14679ddebee9943b9",
+      "article_hash": "5e7c01c3c3e0d48b7dd400054924804b60943055ba680567e74fa2998fd1ebca",
       "notification_hash": "92b1e7256d510968afcaf61b8ac8a9332ba9127662e670b47e81f14ff11943ec"
     },
     {
@@ -6796,11 +6796,11 @@
       "url": "https://support.discord.com/hc/en-us/articles/6461420677527-Limited-Access-FAQ",
       "locale": "en-us",
       "created_at": "2022-06-01T02:51:53Z",
-      "updated_at": "2026-12-23T00:58:08Z",
+      "updated_at": "2026-12-23T01:36:19Z",
       "published_at": null,
       "body_hash": "256724a531b4a6ff8b90e5a1e8df9e239f9801640b40e18d8d73b2b71f4d353e",
       "thumbnail_url": null,
-      "article_hash": "9ec3b048b1b6bfabbe5129f6cd1d36c38d577d1c5aefdebc2ff39f65ef930738",
+      "article_hash": "445a6dc874b4ab80197739f83d75820f36e9f34496e6bba7b34110df3fcb5bed",
       "notification_hash": "d0d8a358b7571992fb030521c1bcd2df72e94fe2dc131bfe29f66c100070797f"
     },
     {
