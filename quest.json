@@ -48876,5 +48876,130 @@
       "link": "https://weblet.square-enix.com/geojmp.php?d=FFXIV_Evercold&l=SE_Store&utm_source=discord&utm_medium=cpa_promoted&utm_content=evercold_preorders&utm_campaign=ffxiv_evercold_preorders_defr_discord",
       "button_label": "Pre-Order Now"
     }
+  },
+  {
+    "id": "1577499624099545128",
+    "config_version": 2,
+    "starts_at": "2026-12-26T08:00:00+00:00",
+    "expires_at": "2027-01-01T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://discord.gg/netflix",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1577499624099545128/1585014801518694560.jpg",
+      "quest_bar_hero_blurhash": "kecJDIIAyUZvlHiHl3leQLEDFg==",
+      "quest_bar_hero": "quests/1577499624099545128/1584954586874118265.jpg",
+      "quest_bar_hero_video": "quests/1577499624099545128/1584954674463641683_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1577499624099545128/1584953398913007636.png",
+      "game_tile_dark": "quests/1577499624099545128/1584953398913007636.png",
+      "logotype_light": "quests/1577499624099545128/1584953398590177300.png",
+      "logotype_dark": "quests/1577499624099545128/1584953398892040302.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Netflix | Party Games",
+      "game_title": "Wait… Netflix has party games?",
+      "game_publisher": "Netflix"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 30,
+          "assets": {
+            "video": {
+              "url": "quests/1577499624099545128/1584954586882510970_1080.mp4",
+              "width": 2560,
+              "height": 1440,
+              "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+            },
+            "video_low_res": {
+              "url": "quests/1577499624099545128/1584954586882510970_720.mp4",
+              "width": 2560,
+              "height": 1440,
+              "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+            },
+            "video_hls": {
+              "url": "quests/1577499624099545128/1584954586882510970.m3u8",
+              "width": 2560,
+              "height": 1440,
+              "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 33,
+          "assets": {
+            "video": {
+              "url": "quests/1577499624099545128/1584954586769268887_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+            },
+            "video_low_res": {
+              "url": "quests/1577499624099545128/1584954586769268887_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+            },
+            "video_hls": {
+              "url": "quests/1577499624099545128/1584954586769268887.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577499624099545128/1584953398761889852.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 3,
+          "sku_id": "1583225130962653315",
+          "asset": "quests/1577499624099545128/1584971746065514598.mp4",
+          "asset_video": null,
+          "messages": {
+            "name": "Netflix Minigolf Avatar Decoration",
+            "name_with_article": "a Netflix Minigolf Avatar Decoration",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "expires_at": "2027-03-01T01:00:00+00:00",
+          "expires_at_premium": null,
+          "expiration_mode": 3
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://discord.gg/netflix",
+      "button_label": "Join Server",
+      "subtitle": "Wait… Netflix has party games?"
+    }
   }
 ]
