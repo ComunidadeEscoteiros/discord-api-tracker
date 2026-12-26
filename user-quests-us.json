@@ -128,8 +128,140 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJK05VMXBmR0J3bkdRc0FXYVJOZkliTmdSNlJkUGkzOXlPTnE5RVRiWm16QlozM2Rpc3M4L2hObUFwdXZnU0w4dnVqYWdLQXltaVNsUUM4YmNYOUtZUTdDVFRQWGNBbEtvUUJ6QzM5dXVIQitrQ1N5NEs5STN4VDdRV2V1bTNhZVFReEtwVW9rVWI2RW1vOVhZYkVKSUZUYVo5SGFFdWpWRVJNVU1RYko0RVJNZGVkRTluIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKaHdjaHhUVTQwV01ISldFTExMdFBhWWtFa29KaURzR0w5enRTRmVwZE16MG5YQU84QzdFc3hMV0NiLzlhLzRIakVVMkdGeUwyT3pYQXpaM2VZZTd2enJWdXJiTnY2UHd6TkF1aUFIMzJZWDB5QlpqMDVZOG9RaTZQTUd0eXM5T2tRN3NRSXJDVDczYVdXQ0RjN0VDN1AxaFhvd29Help3R2dQOXFPWEt0bUU0bGhIK2lRIn0="
+    },
+    {
+      "id": "1553899592100085760",
+      "config": {
+        "id": "1553899592100085760",
+        "config_version": 2,
+        "starts_at": "2026-11-09T18:00:00+00:00",
+        "expires_at": "2026-12-08T22:50:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.microsoft.com/en-us/windows/rtx-spark-laptops?OCID=AIDcmmxvafc3ot_OLA_%ebuy!_%25epid!_%ecid!&siteID=%25esid!",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1553899592100085760/1559995467696312320.jpg",
+          "hero_video": "quests/1553899592100085760/1559990969636749312_720.mp4",
+          "quest_bar_hero_blurhash": "ltcFFIIgZUVcVXh3hJlgfAX3WQ==",
+          "quest_bar_hero": "quests/1553899592100085760/1559995467696312320.jpg",
+          "quest_bar_hero_video": "quests/1553899592100085760/1559990969636749312_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1553899592100085760/1562168943844663336.png",
+          "game_tile_dark": "quests/1553899592100085760/1560026866599854192.png",
+          "logotype_light": "quests/1553899592100085760/1562168246273179679.png",
+          "logotype_dark": "quests/1553899592100085760/1559987758192136294.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Windows Power",
+          "game_title": "What will you do with all this power?",
+          "game_publisher": "Microsoft"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1553899592100085760/1559981566472749126_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1553899592100085760/1562270438061776927.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1553899592100085760/1559981566472749126_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1553899592100085760/1562270438061776927.png"
+                },
+                "video_hls": {
+                  "url": "quests/1553899592100085760/1559981566472749126.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1553899592100085760/1562270438061776927.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1553899592100085760/1559981566472749126_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1553899592100085760/1562270438061776927.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1553899592100085760/1559981566472749126_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1553899592100085760/1562270438061776927.png"
+                },
+                "video_hls": {
+                  "url": "quests/1553899592100085760/1559981566472749126.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1553899592100085760/1562270438061776927.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-07T22:50:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.microsoft.com/en-us/windows/rtx-spark-laptops?OCID=AIDcmmxvafc3ot_OLA_%ebuy!_%25epid!_%ecid!&siteID=%25esid!",
+          "button_label": "Learn More",
+          "subtitle": "What will you do with all this power?"
+        }
+      },
+      "user_status": null,
+      "targeted_content": [],
+      "ad_context": null,
+      "preview": false,
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLUk1kOEV4dnRyczMzancvNjh6Z0F3dXNHNmF0c3gwWkZ4R2FWS0tjYnYyb01ucUgrMFZONWtnRmFidjBodzBWems4TWgrbU5McEZXRVo1OE9zOTVpVGpTQkVWOFpsZGR5RWtXRTlFRHZZKzBLOEF6L25QYkdUQU1jWnI0SkV3QUgrNktWVlNjRFhXaUVLZ1lFM2xtR0NQN25zUDQ3Q3M1dmwybHEvSzJyNjQwVEFSbWdjIn0="
     },
     {
       "id": "1578449295651119105",
@@ -258,8 +390,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKL1Fpbm9meEJubjYyK2lCak9CTWN4SmpVL0MyaWJKRlpxb3FEK3ZhZGQyK2ZaNExWbkFYUlZ3WHV5L1p2YURZM3dTRHVsZXRZWHBvU1dzNTZBdlNXczUxYmlsUVZMa05qK1FBU3VFNVlqcEk5djlrNld6UHhsdUpsQXNDcXZROExHSFB2cCtaMTkxRURSWGQ5bk9LVFNKUFBqUDFTL0F6OUJjZUhKdWQrL3ZzdGR6MlFkIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLTHJPTUFyNHZQMjJpa3JUOXFpQStmc20xTWF5MjZEZUgzTXNKWnNOOGJKZHpnZmlkN05iT2lQUE9HWThST1VVTEE4WDQxaGszdE5SSmRVUWI0RVdwQU9kaUtSZDhnd3ZzNThNMTFDTDhwR0NPYTdnSkNXeVNhQ3ZwamQwcjdheXllbTQ5SzR5NDBQWEhDUklJTzlKbS9TTVROUmZHRjFLWHJQTEFyVjdtbXZxUjBHK2pwIn0="
     },
     {
       "id": "1572164075528388738",
@@ -363,8 +495,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJNHFBeWk3Mlc5ZXBYQ2xMZmNwR1RkczhmZkR2VDU2R292S25TMHpNOGZDZS9ueVZpRnVHdUNuZ2JHVzlHVjFLbzQ3R05pS0tDc0V5ZllNMjRKSXBBRnNnRXVZWjhCL1ExZDJiVGNZTENpUWUrcUpzS25NU2xiek0yenpkK2NhY1FVanVJdnY4cmhoQzRUaVJobmd6K0pFRENZYTNValNiVnkxMlRoc0wvTmhlMVNlWTE1In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLUFdkNS9YbEswOFlEUmxNSzBvalErSmFmdGN5WkU5Q1RoM2taT2E2cXNiY1VvOU4xT3FiN05QRzcwZjQveXlDd1EvR1l1SGtjcjZuU3RtNFMycUlzTHp2VlRkVitvSnpXSjdSRmMyWjA4cXZrcVNoclpKelVjdEVNdVNIeHNYTWZPZlBvbTBGZ1cxeWhrUXFwVDI0MGdpSUFORlBIOFl3d1J5QmU4VTNvYnNKMyt0cktxIn0="
     },
     {
       "id": "1571722578827939971",
@@ -500,8 +632,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMNGd4cFZFU0UwS1dzSG1ZbUdzUHFPZWk0TVRMa0dTWHRzclhEdE55YlNYa2lTa2hISXlmZGV0MTF1UnZFemh0SVVoeXdJbG9JTkVDK0Q3S2lqdEtZMnRuWHFpbjBuQlN5Tm5HaGwzMjdqakpYZHU1eWNuUXVHZ05uZUdkVmdTaFkyR1JvVGphMlNSVUZzYnMwbzJOUmsvSitRU25oNHRaWkpKV1AzTG1qa2dudStXZXlSIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJWndla0ZXU3I1TjB1cmJGWVpQckRnNmRFNzZBY2g5RCtIQTY2ajFsVVVqTEJaSGVCNFdUcWY5Vmc1ZFg4L0sxWVBQUjhwb3RSWmZaMVErTVpYTFUyREN5S3BRRFRPdFQ5R29PNXRuMzZYSXJ0MGEySWNvLzIrMTlaV0dEVVdVbGpzaWNwL0hnZUUrTWVscWp1SlBrN2ZzT1pUbzFtVC9sN05tM2grbGNFZnZ2SVpCdTVpIn0="
     },
     {
       "id": "1575505398306185350",
@@ -604,8 +736,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJNHEvY2lzcDVsdnRYVFBxMG1qU2hqU3NtS2tMNFN4R2hwUFNDOXhZZkw5aDRNSm81RXZ2dTlBd2plajJjbUY2QkNGNjhjWHZNMEVtai9xa2ZpTVV1NkhQVUo3TkJlTXN2ZDRuZE8vNVo0SGs2eVI2alRKaUFCVW1nWjRlMi8rR3N5TVJlbXdsTlpnQ01wdGt4aXJvcklsQjJ0Y044cjNHbUQxa3F4bUI3aXFseXN5b0NJIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLR2hVaUs2Y0twRHZHUUtPamhKZWJZZndhQWcxRFB4YklJV2h3VkdDdWY5enUxdzh4Q2c2bUwyTG1QeXlJdzdCTGE5MUVWZE9DbHhDeWdyZTdjOXg4TmxQK3lWS1dOaWN0aG10ajgrcnYvSTZXdmNjNDRvTDQ1c2x3ZjdZN3hvNkQxQS9uNlVTTXRCMStMTnowZGJPMlZseHNaRXRDQzFhWTFITGl0cGpCM1dCZmlrY1h3In0="
     },
     {
       "id": "1565470298264838154",
@@ -707,8 +839,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJWU1UWGJhY3J0U1BzTlNyUHpUM2tzOXRNQnBKbis5ZVBpRzFZRHl1d2owbUhRRWtNTjEvc2JiWktDZjYvK0R4WFJSV3JFOG11bjBNODl3YnBTOUh2a0RjTCtIT1g5UUY2b3hKVU1tRkRLcHBRMHBRMU1LcFJPT0ZyTHhMN0Zlek9YaHpNWnFuUVZHQU0yZHlDZGpKanZFVUQ0UU5VazFpdmZ5M3BnRXBMTXV6S2JScWNUIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJVUZhSDZsZ3B6M3duQVVPaFJKOFM3L2ptaTB3T0RIZGF6cTRlbVlUTm9jNTRFaUk5L2dzbE9nR1Qva3c3MW1oTm5meUcwVmVIZ3hRMDZRT1gzckJUZDFJN2U1NUpJT3d6TlVJWnN5TklHTlZGN25iVnozQ0htQWMxdlE3T0M4MXBZVFlHK0xyR28vMmxuMTd3b2h1N1NqV3BHTkVIMkcxcExGSXh6L1p1VDlNS2dQMEN1In0="
     },
     {
       "id": "1564712834909077515",
@@ -810,8 +942,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLOTJBYVJ4bk10c25INlZsc1BVbXhyeDJSOUMvMWlpTGFVU0NGb3d1VCt5cDQzajNxdjhzblVDZkUxOTQyNG9wQVhybU5Mb3FiZnNMTGtHclFEZGQvQTNFMmdtQllrbDBFWVFqcWtzczVBK2FiZmIwRW9CeWlEeC84Z0tSaFJraU44elJDbjJ5Vms2S0x5aXBOZGJScmpyZGxIVHF4czZqK2NLcmpSblZsMUMxNmVBYmFJIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJYmVxNGI0RGVtRm5ReXNBWklBSHVyQjRHRFhIRG1yWE8rTDNJYytLd2NVKzhJZmVYY28ybzhqTDYwY2YzYWQzTFczL2NObVRJeEJ1ajE5UEx3TnMxWmxvUU5QWVdGOUpKczU5Qm5KRFVqMFozcmd0RHVFakhocVV5bklYbnYvamxrRGgxMGEraW5CWXJKMEpUVXUzYUNHRUxPM3dEL0hsMWxDQmQzNWNLVU5xSUhqWVB4In0="
     },
     {
       "id": "1554269773607604235",
@@ -944,8 +1076,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLZGJwS3lSV1FCWkFZZ1huK042V091N3MxYUloVDFKd3NlMkQ1T3ZwV3lRNFdHZ1dPdE9zVHFGUlQxWVg1b3NXR05FTXgxOUxOalFnbDdIVGlmbm5oeTN6cVBQZUNISitwSXllNkVkdnlUUnFycUI2RUQ2aitXdkFYVWRjU0cxYUtaTERxcG9RY2FUYzlVVmhDVkpUSmtRWmxadEEzNE52RlltWjR4dkF4enUzd0h4L2toIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLaEFyUUwrcC9Sd2Jwa2E0ZU00azBUbTUzTkxFRzh5ZWM5M2MvN0F3RWFpenI5R3lEQWFSWXJwQ2NvNGhlTzZqd1VkT0VHUlN2U3BPMWRCNHhVR3pQeVlLTlY1WDhqQmdnbjZwbFE4czMyS2pqbG5XQW5FcGJBVUNzU2E2Q3Mzb0JUbmF1QU4ybTZjQmthUGdvc1FvbFh2T2FNYWFzSmVnbTF2VFk1WWVTaWlRbkw2aDVJIn0="
     },
     {
       "id": "1557221926944899082",
@@ -1028,8 +1160,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLWW9pc3llQmpiVXNJcE91ZGdPVVZUeGtqM0FISGVvS29ZaU5wMDhPT0NDL1NLWDYvVHhQemNiNjlqNDlucndqSkNuNk9Hc0oyUjgzSTJPcVJ3dVlDeTc2Q045UTJRQnhZMFQ4My9XeUJPdzNBZmhKeHpiQ2dmckpxRnArRzd3MUFiMHJMMzY4Y0d2Nk8rcWNqODMrRUtiRlFWTHF2U3d6OVc3cTFBTTZyQ1FvbEE3OXA1In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKWlhhRWFxMks2bUxKQWxYK3l4RjhaTGVML0xIUVN6dVRDOTBUalF1VmhqejRibS9teE5LemNrM3I2TzlFdk5Ld21kZlIvS285S1hPOVRUVjRBdDVVT3Q1UitHTnhwRHlKZGhHK2hBdWV0NUlWSERVakZjVGkyOWpQZ1l4U1VpdE9YK2w0ckw0M2NqYTNQcWxHMUtaaC8rVllBR2Q4OTNGeUtGaWtBL0xRcEpkcmY1V3JNIn0="
     },
     {
       "id": "1577840532347166730",
@@ -1159,8 +1291,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKcU9QVWlhbmdJVitEWis5WU1pbTJYekVkdzZPY2o5RE52RnV1Zld2MVRwblVCRDhiZXBpVTFKNWVjQjZET0hram12OEE5WEVndkh3emo3SngrR2xMVk9iSTNORkZqVjE3LytsVWNLc1RGa3d0blQwV3kyTHFKTU9zZmJJR3FtcHY4VDRWUzRPUFpoUUxxNVU2cjYra0pnL2RtV1pUb3pNY0NGbHlmaXRodXpNYmpiUGh1In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKRzd2RjFDUTJLU2JCak92M0xaSllwREFWM1Q2eWREcGt1YVBLWXRMeWMrSkYzc3Bja29LY29jQklpY0VJbXZCQ3VYV0ZLajFudDBraElwSnY5eE9jeDN1c0hZQUdOeEN0Z3JZbVl5VHVXYWJValpucXhNSGxFMGEyclQ3RU82Snp0NzNPa1VSOWkzZVg3K3RRVWhITlpqUElmVkV0Vm1oWEh3d1FlNVpqMDVHNjViU3Z5In0="
     },
     {
       "id": "1577498535287333009",
@@ -1290,8 +1422,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKT0lCaThPZlZEcVUzMC9yUy91UlNBVWpkMWkvaWowY0tEaThGMnhBTko1SWl3dXJudmdmTHdQeFhHdWpONFgwdmdyWTlYY2NFaVJhSFFNeDdVbzhzbXBvSUYwdm01MlhFdmcyelhudFg4anFsZitJUll0UGg4Y0FBRldQcnVaRThIdXdCODRFWS9WZzNEVGRRK3RaL3BkNy8zQUpHN1lmZm1YSGxIREY1aGhlMEVkUDdkIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJZnNUd093b291WmtWVndFKzV1M2p0eC83REo0Z2MzZ1lBRjFtWXVTM3piejVkZHpGTGNIZElEZkxZZC90VTh4Z0h5QlRhbnFyZDZqYk5lMldENnY3ZUhtUjFScXRvNDhJUkJlVlgwcTdYbVVMeWxad3N4dlNseFZNOTk2clI4S1RnOU5lUExxWnV4TTQ2K1hhcEZlUk92N2VHWU9EVnVpekhsNVhQSjFTSStkZmlLbFNaIn0="
     },
     {
       "id": "1579389936509919252",
@@ -1392,8 +1524,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLdzVUdklRR3dYR0REaWFOTVV6QTQvWlpxYkx3UGlvNWgxRTZCaFZvejdHRXUrbUpmMmpVUXdjbnc4OXNSVmg3L2MyU0ErcWdUUUFlUFQ5YllBTlYzRFlFd0t4VUVEM3JLbEcxZXVzRlVnQjgzN1VJQmVNanF5RWltRDk1SUxiM09qMXh2MXNJbEMxTm5RajRqbjhoWFRZck4vVDBnMWQ3aUQxWHRnVklWd0ZrVG5NZFg4In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJbWRJcm9kMG5KNTVPZndXc1U5V0g3YzllQWxNcHJRUmZ3Mk5OMms2MXd6bHBWZ3l6ckVTTTZsUzIvczcwM0p2VjBuVE9pTS9POTJhRmY4b3FTa3hzcWg1Y1dyYlJ1Vi9iRXRPNzJhTlB4VVJSL0J3YmRoalBWbGx3bnZnUU5mUlNYamlzQzRuL0thbkdsQUN4cnQ3Z0JFYUttNytUNTZSMG1zQVBlVkJWbVk2UXRtWGJpIn0="
     },
     {
       "id": "1578511629128179742",
@@ -1499,8 +1631,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMQ2g4NlpzOG5zb0pWRHFPT1c4Y2pTdVFrVVg0UW4yL1c2cEdIRXdObzVVVSszMndTYXVKSHQzN2JUUHlyTmRlNE84UE1Qb1cxU3pNeHBqaHpGVm00SFFBRUVaeTBDN2JqeUhzV1NmaHJrNnBwaUVaSGpIVkxLVCtQNG1jSS9JZEQrWXZ5WWwrYnlGK2Z4amFzenpxcTlhRkZZM3FYQlk5alVlWk1BK2NKOTRESTVOdHdSIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJQXYyQkkzSW4rMkFKZVdEYnF6TmlVL1gvQmtDdDFNd3BweHN6YmhubFhra1NPMzM1L1dCRDJ3eng0Y1FTenJXdUlENzlScTZVTEJrVktCVUx5QVpTclpsNDF2RHZpeE5FWTF2SE9zN3lXN1dMOXA3Q1piVS9LSllkQ2lhdHNONUk0NUdCVTRmTTJwb3U0dmVwT1RNUmEyV29hWHZpaXlZbWtuLzBtTzlMYkRCbUJWRlhuIn0="
     },
     {
       "id": "1567320367650054174",
@@ -1596,8 +1728,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJZmdmT1BvY1NKZnkyWjdKM1hyVVM3YlF1L3FQZmVCRmYrVlp5Y2VqN0NWQkNqU3NhU3FlajUrOWduWmswMUdRU2gvcllGbS9INWh0MFUzOVFDVE8wNWlocEJ3VTY5YzFnNWx1TFhlNnNFbE12QUdrdUF1aXJHN0czNWQxNEJQaWU5Wjk5aEVaRkVmaEMva1JFbXJ6OVFYbWIyU253dmVSNVlaSEZxbFpZakNLT29iSkFsIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLSFp3OFZjdm5yTnlBb1U3b0c4QlA0blpaOUV1V0FSZnZTMCt3b2FpSU82ZFNFK3AxZDczaG1tbEtRRnUyTURhVG9VRzM4cG9Pay9qVXQ5am0zUHNidzJsT252UnN0NjVNaXpQUVF3ZnhKWHp0VUQxS0xIUlRNcGF5ODJYRGo3bWt2dm5mZk5EdFVDcEFReVRhVzBtQXhmL3ZQVk9Sb0dFcGxjM2kzNlBaeXJKZUNsM2lBIn0="
     },
     {
       "id": "1554269641650610208",
@@ -1730,8 +1862,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJRDFpems0cElWMkRYaEk3dDcwNHFZSGhuNGc4eUhvV3VKSmNBSEMzUDlVNGFnOWVva1hnTklIMFBOMkRvbXVZWHM0OHBGM2hncXhWVXFrWEpDYUlsMkFjMHZDbWlLTXRzNWZ0SnNScDFyWE1ZWXRxSzM4QWFOUkFPc0o4d1l1ZUo3RVVZb0t1dkFjQ1Z2NDFuZzNGbzZwWlg3Q3pONG1ITGwwTmpma1BVZWtMaGhEL0l5In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMcVVCbldFeSs0OTNBL0h1eVNvcjVCYW1tR2JWZkUzQ3hzNjNJbnJ4ZDk5YTc1ckJnNktNWDNScEV4YXcvSFpzZHJuYyt1Q1k1MHNkbXM2eFh2WExBV2ZHdDhINUM0ck1GdTBYTFBzaHNFTVFsd1Rta3pFT3B5ZTlqWHhjc1Q0aUw1SFlXMW1nTE52bmNETGhoeVNOLzRUeGQ2TGhNREtkTEFEVEdHcVAvRUFIY2F3VGpyIn0="
     },
     {
       "id": "1573026827268653217",
@@ -1860,8 +1992,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKbUVhWDFuNWw5R1lzODZYNDN5TUt1eWlURWk4V2dTc1lyYjJGdkQ1UGlLK0YxRzRxdm5qNXl6cW9CdXlzc1dwaGppbjBKQVEwL3BPa0h6UDVZN3gxdFN0cmlFb3hTVlkvdWdSWU9qcGY1aGxrM21OemJDR0JDNFhlNHRJM1czWkpxVHJoQkVMWW93WFN3L01jUlFZemJGZ2xvQVl0b0JDS2lyZUZLcVJFL3MyOFUwb2tPIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKcDlCeTVwU3BTQ2F5V1c4NjJ3dHhzTTg3WDdYZi9Ec1pidmY5N0c3cFJKR096WWd1QnhIaDNzSWd3elhTaTBwR3E5VWcrbzJDWTZMUVRraUlkSFJnaFJ1MXZyR2p0MFJWV1A0K3FmRXNEVFFid1ZvSDRUbndkODFBV3dvY3lYZlRabWpOcjkzTzM4RkUvZ1ZRRS9DY3hEbVhkRlFseEl0WlE0MjdKNGFmRFFEcEVvNThBIn0="
     },
     {
       "id": "1578267531171467429",
@@ -1992,8 +2124,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKTDJOTUtySHJ0UE5GLzA4K3BUbm9ySWRXWDUxaVE4Qk5YeVZxdklDbkgwdHNhZDI1SVZVZXA4S3Fad3h0ZElqbmVZUzdBWGlHQzVWa2FwVjlVUTZGUnhLRGUvN0E4WnhLWWN0NHVHbUF6T0piMEZCK1l3bFhQOFA5QXltaGJpVGd1T00ydGN2c1V0aUJsQ0g0QmlDVEUrSWZUZFpmY0lyM2ZkUGpoVkdOVjI4bmR0TEJaIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLVEtXbTZZY2NxVWVadEVzRk5wbm52SnUwd3dQTUtOUmhHdmg3Ui9ubUc2a2xaMzFCd2VrRjlZcW1xU3RBMFI5eDNOczh4REI3RFJpR1lCZG1nYlB0eVpaOGg5aWZNSkNTWU1MU0laM3ZLN29jd1Z1dzF2SVE3ZmVSdnduZmJ5Q3VudzhqemFiNXFjZ3VhaE5nRHlIeWtQNkdEL0hya3VtdVR3ZnAzd0Z3Nm5oM3A0aktuIn0="
     },
     {
       "id": "1579392616506851368",
@@ -2124,8 +2256,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKSWVIQWJlaXJBZVhCUTREdDNlOVZqZS9iOTVKU2lCTGlaOEtUWWppbzdSdkp2WDdVZTZsSFkyT2pEZmZCZXZsd1ZCMWdVVjJHckU5T2hKekY5bHpnR002T3lQdVJUU21QY0lkVGtvOU9CZlNjV095N1lVZHlXb2l5clJUUGhXZEdhcWdXOWU2aktkT0RlSFFFVFZhT0RkSldzQnhKaWVhaUFjNGlWa2tRTk1FVHhESjU5In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKcHcxWVlNY1N4RTY2UGpiTSs2MnJQWWRNc2NJTktsbFNqWVpEMnF2Zm1TRWFDYmEvNlFFdkNFMzluRU45UVhaVGcwWW8xVC9oeDJqb2w5WEx3ODhzNGdwTWNtNUZDaUlFeFZRUW9IL08xUWwvWHZCMzJYMWVzYjZEZit6N2NNdzR2VmlYNFNEQUl1bEN6YS9oNmlmeWdudmgxTFpmSFBRTHVObC9VOUtIWTRpem9WNUxTIn0="
     },
     {
       "id": "1565599842900643881",
@@ -2221,8 +2353,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLWHRFczArN01Eanh2cEZPbmdlbEYyVmVBV1BmY2RtQnIyaFN6MEtwY3ZjcmdWRFlJREQxZ0wrblBRaGlTOFJOMUxpeEpwME5qK1UxaS96UmduWTZxZDVvWWdhTzUwODhnWENqaDhJaG83M0xLcXRQSjZrb3RUeDdFV1Y0eWpRdmYzNFJlSHUrVTFmTlJZTkgwaDNZYzhHVy9KdkFscldjbHpOTEpUbHpreWdpM0hkNW0xIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJM2laVTZBVGhXWVJpTG1KV2NYdlNFY2RzUkNqVW9SS0lUakw0ZU4xRzFkeWVhcUNKL1E5YVFJSy9yWmJOUTN1ZnZUNmE5UnR2SXpRQWR1L01Bb01kd2xLVEJHeHZUeHF4dVQ4L3FUWVBEN3YzREFreTlHYVpPNU1IY04vMldYemRFaTFOdW1SK2dvemw0SEZZTjQ1Qnp6c1ZFVndENVVXZXVhUEF3K3VrOWtRQVdhc2tVIn0="
     },
     {
       "id": "1574587751037149225",
@@ -2359,8 +2491,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMZWdueXhwOGZ0NzRKSWswcnZmUFkyaGR0R3NldHpab0Y3UTJzd2RyVjVocFhMY2ZKeG8vaGJMNTlWVXQ4bzI5K0xGdkVrZWVZckkzbkNzU1NlU0F3dHBIY3BnOW50ZURDb28rZ3h5bzZVZllxbzlGUGZMVXpxQStTSmRsYVgrTVlHY1dHZnFnQU9yeWRlQWZQNGQyTG1BR1hTeTVVVGFmTkwzRnRjVmdCbXlEU1ZNQ2tRIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJUnpCblAzd2o5Y1VVc2FxRFh5SmdBTHJoNGdtdW40ekdXWDVSSEpLNHg0T2VSeGN0dTgzbmQ4QzF0UTBvd2NOMFhVSjFmQVppZ1ZVOTBaVmhVcmdlWXRLSXJkTVpsTHlycWlqYXhMRm5LU2ZQTFQ0ZUh6UFBUZ2lhWkk2TUNqajBwSDlPcWh3cG1yTk1lNnh3Ny9KVUNZRGNrTjd0V2xUWmdDK0MvT1pLT0RNMmcrSG1VIn0="
     },
     {
       "id": "1574468148827258923",
@@ -2490,8 +2622,97 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLM0NUV3pRb0ZsRnczNXhUSExuOTVxdUlMOEk4Zjd6MHpTbEhoYU1abHRiMDN6Z2Nsb3MxQjIwTmZsbDdrS3djZEZCOGZRQml1OEFGc0lHRDJVTzdwSHczY3BPRmR6VEUxNmsybGZLQ1F3NzcwSkh5RkdqTEdSbm9SNlM0emFVMDRaMjVlNjFFNzdZZ3MvK3BqSmIvVUNTRjF1dTZVV2xaaXVHSlpsTUo4WWd6SGxQejROIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKVFVNQ2RNdlVmQzBCWkJaT3h2OE03bjlvRERBb2IwSlNtaWUwa1UxYXBtSHNoRE5sK2t0VEQzSlJGWnJYUG5GSXhiN1RTTjdBZUUzZHV3YnpGMGQ2YXlyN3ovYy9leVNISkV3ZjFPcksrcUJ3UmpNa2RkaERiUjNkOGtxTHExd2dzYnkzRHhEaTBKNG9kN3dsemlpMDFBbTUwRk5BZU1NYVlUZnZkdjRpS1BRQXFEam5CIn0="
+    },
+    {
+      "id": "1578063535047450665",
+      "config": {
+        "id": "1578063535047450665",
+        "config_version": 2,
+        "starts_at": "2026-12-03T20:30:00+00:00",
+        "expires_at": "2026-12-05T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://osrs.runescape.com/download",
+          "id": "1180205756998488064",
+          "name": "Old School RuneScape"
+        },
+        "assets": {
+          "hero": "quests/1578063535047450665/1578064862607573063.jpg",
+          "hero_video": "quests/1578063535047450665/1578064863337386015.mp4",
+          "quest_bar_hero_blurhash": "S+cJEoZvInmIiFd5gGQEiHg=",
+          "quest_bar_hero": "quests/1578063535047450665/1578064862490132500.jpg",
+          "quest_bar_hero_video": "quests/1578063535047450665/1578064863337386015.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1578063535047450665/1578064862532214814.jpg",
+          "game_tile_dark": "quests/1578063535047450665/1578064862532214814.jpg",
+          "logotype_light": "quests/1578063535047450665/1578064862599323648.png",
+          "logotype_dark": "quests/1578063535047450665/1578064862670626868.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Old School Runescape",
+          "game_title": "Old School Runescape",
+          "game_publisher": "JAGEX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1180205756998488064"
+                },
+                {
+                  "id": "1162151882039504916"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "700 Orbs",
+                "name_with_article": "700 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 700,
+              "premium_orb_quantity": 840
+            }
+          ],
+          "rewards_expire_at": "2027-01-04T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://osrs.runescape.com/download",
+          "button_label": "Play"
+        }
+      },
+      "user_status": null,
+      "targeted_content": [],
+      "ad_context": null,
+      "preview": false,
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMaURCUGRqZFhTTGh5SjBwSkJrRHFWUVQ2d08vR24yNVdFeGo4MjBVODkyVE01dEgwakttdnlUUldSMUdVWEZBNk4wVGlMbkYzS1hIRG9pVWFNMk9ueGp4c1FQZm04UzVOQlhTRzVBaCsvK3ZXODBSUUc2Z2VxakpiVHpMYU90UG5tWFk3MVBNT2FrZ0szN3E5dzNhQ0FpODgyZHd5R0N1ZkZIcWhLVEJzVG1lbUwxN2J5In0="
     },
     {
       "id": "1570910455390666793",
@@ -2576,8 +2797,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKTjFiMVN6S1g3VWQydXM3QnhhZnNvcXRsWVE1c2ZCbWE3YTFGRzJLRkc5NWh4WFdSaGdMRHdqZ21tZnBBb3Rjd3VXanFmRVNWR0lxQWFxZ0ljZlBrQ0U0M2FvM1dsZWdMY25SQVJyUzRRM3BqZ1N2WS9nbVlWQlNJQkc1RVphYlpLWk5tcUdPMHlPRGVHTG51bUtDYVhua2pBQ3g2YklEUHdpUkpiSHlsVjg3MURycHplIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMa3A2YnZQaWU2ZTB1eCs0NVJ3QUNzeUl0aGdGTlRRRW5NNURlcVR1ZEc2ZkpJdUNlUDlpQzNSTDVtMFU0SEYwWlNrL2ZDeGgrZ3V3SXE4bkZabFd6Tm8wemp2L3paMmpwTmZ5aiswQ1RPL0RtNkxFazZyNG01OTM3eEp4eXgyTmdpSjUrZzFGWUtRR1RIbFB2ZndvODY5bUJYYjFXZnNzdmRZdXpJNzdOZWFUNnNaTk5kIn0="
     },
     {
       "id": "1574926639333122220",
@@ -2662,68 +2883,68 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJNFRsNi9mbkRGU084cEU3bVFZQndoY3l1OEVRZElFc29OSUVXd1k5TXdleVFIbU5wTEorWXNmbDk0MlZiOFRDWW52Zk9UbEdZOHNHSlVDUmRLYWNMWjYyVHdzUGlrRUNwRDBRZ1JtQ0FvYlRDaGZjMWhoMlVxWGlWa0NtdEpwem5JbU8vOFM1bHp5ZU02cnQxYnc4N2JBSCtrQzFabGxNTzBMeG8xbm1FcUVuWENsZzhLIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLU3pBZCtyWmdhOFliUnQ1RGx3cDNLaWJFV1pSell2LzJTSnB0Y3l5MlFDMXJvRW93V0lKWG9UWEdUUTNEVENrbklvelZxZDBWeUY5aStvMGF0UG80RUYyM3Y2bCtVcDVvUkVURjNKQThrc3RQMWVjdjd0VTE0T3RmL0Q5R0VETURRdm15ZWdIa2s3VDg4L1RMajYzVlNGbGg0Zk5vdWtiYW1lUEFaUGFzcEw2WTUvVHJRIn0="
     },
     {
-      "id": "1552724802249433261",
+      "id": "1578221554142285997",
       "config": {
-        "id": "1552724802249433261",
+        "id": "1578221554142285997",
         "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
+        "starts_at": "2026-12-21T18:00:00+00:00",
+        "expires_at": "2027-01-04T01:00:00+00:00",
         "features": [
           15
         ],
         "application": {
-          "link": "https://2kgam.es/4iPoH0M",
-          "id": "1531874750249566429",
-          "name": "NBA 2K"
+          "link": "https://artificial.movie/",
+          "id": "545364944258990091",
+          "name": "Discord"
         },
         "assets": {
-          "hero": "quests/1552724802249433261/1571933514872393888.jpg",
-          "quest_bar_hero_blurhash": "ZlcGJITHSZZwhXp0hXl3gIMIFw==",
-          "quest_bar_hero": "quests/1552724802249433261/1571933976057225336.jpg",
-          "quest_bar_hero_video": "quests/1552724802249433261/1571933290250768446_720.mp4",
+          "hero": "quests/1578221554142285997/1583184788049760317.jpg",
+          "quest_bar_hero_blurhash": "khcKEoQvhGq+iJiJw3s/6vo=",
+          "quest_bar_hero": "quests/1578221554142285997/1583184788049760317.jpg",
+          "quest_bar_hero_video": "quests/1578221554142285997/1583185319854088202.mp4",
           "game_tile": "PLACEHOLDER",
           "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1552724802249433261/1571931302582681812.png",
-          "game_tile_dark": "quests/1552724802249433261/1571931302582681812.png",
-          "logotype_light": "quests/1552724802249433261/1571932132769538129.png",
-          "logotype_dark": "quests/1552724802249433261/1571932166546264075.png"
+          "game_tile_light": "quests/1578221554142285997/1583184882945884241.png",
+          "game_tile_dark": "quests/1578221554142285997/1583184883172384930.png",
+          "logotype_light": "quests/1578221554142285997/1583184858782498816.png",
+          "logotype_dark": "quests/1578221554142285997/1583184858660737155.png"
         },
         "colors": {
           "primary": "#4752C4",
           "secondary": "#000000"
         },
         "messages": {
-          "quest_name": "NBA 2K27 Vice City Edition",
-          "game_title": "It's a Vice City takeover during S3 of NBA 2K27.",
-          "game_publisher": "NBA 2K27"
+          "quest_name": "Artificial",
+          "game_title": "In select theaters Christmas Day, everywhere Jan 8.",
+          "game_publisher": "NEON"
         },
         "task_config_v2": {
           "tasks": {
             "WATCH_VIDEO": {
               "type": "WATCH_VIDEO",
-              "target": 84,
+              "target": 124,
               "assets": {
                 "video": {
-                  "url": "quests/1552724802249433261/1571932366643925134_1080.mp4",
+                  "url": "quests/1578221554142285997/1583184787827326986_1080.mp4",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
+                  "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
                 },
                 "video_low_res": {
-                  "url": "quests/1552724802249433261/1571932366643925134_720.mp4",
+                  "url": "quests/1578221554142285997/1583184787827326986_720.mp4",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
+                  "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
                 },
                 "video_hls": {
-                  "url": "quests/1552724802249433261/1571932366643925134.m3u8",
+                  "url": "quests/1578221554142285997/1583184787827326986.m3u8",
                   "width": 1920,
                   "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
+                  "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
                 }
               },
               "messages": {
@@ -2732,25 +2953,25 @@
             },
             "WATCH_VIDEO_ON_MOBILE": {
               "type": "WATCH_VIDEO_ON_MOBILE",
-              "target": 84,
+              "target": 124,
               "assets": {
                 "video": {
-                  "url": "quests/1552724802249433261/1571932366643925134_1080.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
+                  "url": "quests/1578221554142285997/1583201986956759181_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
                 },
                 "video_low_res": {
-                  "url": "quests/1552724802249433261/1571932366643925134_720.mp4",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
+                  "url": "quests/1578221554142285997/1583201986956759181_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
                 },
                 "video_hls": {
-                  "url": "quests/1552724802249433261/1571932366643925134.m3u8",
-                  "width": 1920,
-                  "height": 1080,
-                  "thumbnail": "quests/1552724802249433261/1571932230027059322.jpg"
+                  "url": "quests/1578221554142285997/1583201986956759181.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1578221554142285997/1583184788301549750.jpg"
                 }
               },
               "messages": {
@@ -2764,40 +2985,37 @@
           "assignment_method": 1,
           "rewards": [
             {
-              "type": 3,
-              "sku_id": "1570925242799497256",
-              "asset": "quests/1552724802249433261/1571256507062817071.mp4",
-              "asset_video": null,
+              "type": 4,
+              "sku_id": "1287881739531976815",
               "messages": {
-                "name": "NBA 2K27 Expert Player Medal",
-                "name_with_article": "a NBA 2K27 Expert Player Medal",
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
                 "redemption_instructions_by_platform": {
                   "0": "PLACEHOLDER"
                 }
               },
-              "expires_at": "2027-01-26T01:00:00+00:00",
-              "expires_at_premium": null,
-              "expiration_mode": 3
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
             }
           ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
+          "rewards_expire_at": "2027-02-03T01:00:00+00:00",
           "platforms": [
             0
           ]
         },
         "share_policy": "shareable_everywhere",
         "cta_config": {
-          "link": "https://2kgam.es/4iPoH0M",
-          "button_label": "Learn More",
-          "subtitle": "It's a Vice City takeover during S3 of NBA 2K27."
+          "link": "https://artificial.movie/",
+          "button_label": "Get Tickets",
+          "subtitle": "In select theaters Christmas Day, everywhere Jan 8."
         }
       },
       "user_status": null,
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJUUlUa1J6TkZUQmQyZk9BWEhxQTRyaUNHQ0ZBUUNSTG5wNUIxWWFrK1U0Z3FWM3pYdzhmSXNURFcwSGFqc1JCSWgzRjRYQVdid01vL1I0WmdkemlCdGlYK3pyTnhIREVrcUtETW0zbzNoZTE3VjV5VFVFZVpwUkI5eHgwNEJleVl1VTlHQldUSnlEYlZyNytlbU5BZmdSSytJMm94dnlPbHhyclJJKzFCc0hwSEsxQWVIIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMaHZ1YkYvaTl1SGVyaTZWSDhBUzFNakY1WXRvZ01aNHBKR1JPTzlWdWxxaE9Tb1RzRWtGMmR0dGZpczkxc2J6dmFHUXJJWlJ1UDNrUXUvYk5hN1dZOWtvV0tkVllXenhLQWhkMlBlZ0xhZDRMSG8xdFJrMkdPejVCMzdVMDFtd3plOFYxODlrRGJocm1iYnN0aUQ4cExheGo1eEx6TUo2eVlNSGxBRHRHcUN2REt0NEgyIn0="
     },
     {
       "id": "1582590341968822314",
@@ -2892,8 +3110,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKN0JsMTh6SmhFbzFac0xtMzJIdmYwZ1JFR1E2MGlQWEsvcmlyb3JnQXFoNStlSTdpZ0RBN1NUQ0t5b0JuL2tvNytlOFI5Z0F4eW1KTVBtQ2hPL0NZK3NteSt6UFJIS2dBWGNPYVBuN0d3aFpBQlB5T0FVL2g5U2kyNk41NDl2WnZjY3NUczFOWUZUN1IxV2FzRkJGaXV6UzVnSnpXM0JLbkZqRENKQUJEU2NKeGVmTEQyIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLZ1BLT0xoak9PNUNsblNEK2JUa1AzazJlNmVUUXV0REdYbVFVRkttTWN3OUJXTThLeFlLUFBrNkM2R205aDlWeGZxTUJxdkw3dGZLM3lDZGU2YXhZTlFpOGYvRDZvSXhLODE1M3VCSFladVF1eVBmWFdlbjVSa2VBdG1XWFI2ZXRIZ1c3UlJlNFFzT3ZFeWtBaTBMUHB1bnc3NTYyTVArbGhxODZnbVBybXk5RDRmcVNDIn0="
     },
     {
       "id": "1584628898098843690",
@@ -3022,8 +3240,140 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKdVlVNVNWSXMwSyszcmJCL1JPZVdMUDJjOTkyNXloaTRHRVFSK2FTcEtGbHBLMlJHdmhRQ3ZzZVM3VkFlV29oYjZnelFSUXBwYmd1QVlsRTdldG8zVmYzbGJ0UTU0VE5kZWYrRUxsamROWStld2NaVktCTDRMcno2RTljYk5oWmVkbUY2alBEM0F1RlQ4bk1FR1BGeTJwUGlXVUJXWEJBZGVGaXIyQ09WYWt1OFl6LzBYIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJaXVGS1hGZ3E3dy9sWnVtcXB6NVJYNm9obTFFMzFJMjNnY21EVm9sUHpNWTdtbmZhYkVOZjRLK3JGTXM4bTlnWjNlcStUTkUvK3VUTkpRRGMwQVEzdjI2Ym03OXppandzcVBmM3dVS1NPRDIvKzJsNzFXbmxQUFRNVjJSMXRnMzZpSnpRZ1NPNlU5eHZDY21tclN0cXR3OUMzQ1ZvM2N5bjZzSWNuUlNOMkxxeU9GbFBDIn0="
+    },
+    {
+      "id": "1568025226791493682",
+      "config": {
+        "id": "1568025226791493682",
+        "config_version": 2,
+        "starts_at": "2026-11-17T19:00:00+00:00",
+        "expires_at": "2026-12-28T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.dominos.com/minecraft-dungeons-ii",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1568025226791493682/1569525618826022982.jpg",
+          "hero_video": "quests/1568025226791493682/1568406366048231434_720.mp4",
+          "quest_bar_hero_blurhash": "kAgKGogGfZZmmWiIA1AESJc=",
+          "quest_bar_hero": "quests/1568025226791493682/1569525618826022982.jpg",
+          "quest_bar_hero_video": "quests/1568025226791493682/1568406366048231434_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1568025226791493682/1568405937046298687.png",
+          "game_tile_dark": "quests/1568025226791493682/1568405936471678986.png",
+          "logotype_light": "quests/1568025226791493682/1568405982856482866.png",
+          "logotype_dark": "quests/1568025226791493682/1568405982860808343.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Domino's x Minecraft Dungeons II",
+          "game_title": "Domino's x Minecraft Dungeons II",
+          "game_publisher": "Domino's"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 14,
+              "assets": {
+                "video": {
+                  "url": "quests/1568025226791493682/1568405883426316308_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1568025226791493682/1569525689525207142.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1568025226791493682/1568405883426316308_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1568025226791493682/1569525689525207142.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1568025226791493682/1568405883426316308.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1568025226791493682/1569525689525207142.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 14,
+              "assets": {
+                "video": {
+                  "url": "quests/1568025226791493682/1568405883514527795_1080.mp4",
+                  "width": 2160,
+                  "height": 3840,
+                  "thumbnail": "quests/1568025226791493682/1569525689525207142.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1568025226791493682/1568405883514527795_720.mp4",
+                  "width": 2160,
+                  "height": 3840,
+                  "thumbnail": "quests/1568025226791493682/1569525689525207142.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1568025226791493682/1568405883514527795.m3u8",
+                  "width": 2160,
+                  "height": 3840,
+                  "thumbnail": "quests/1568025226791493682/1569525689525207142.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.dominos.com/minecraft-dungeons-ii",
+          "button_label": "Learn More",
+          "subtitle": "Your perfect gaming companion"
+        }
+      },
+      "user_status": null,
+      "targeted_content": [],
+      "ad_context": null,
+      "preview": false,
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLT2prL0Y4c1V4ZDlkZW9LeER3MktRV3lUR0N3d2dYOFR1N05pb2JoZ2Jwbjk4anlqQWMzS3RrK0VYdzhQWXh3bDJISGw5MytHTGhmYS9jaDEyV1Jkb3htc2hST0JsZW9HZXpGWVY5ZEMyUTZaUmxCUjVKNjFvcGV5QVhmMzVybDUyV0Y0bG1jMVRTbVhQc0thZnNZb1FKMUhIbTg5UzFXUkdUUDZLdFB5K0I3c3ZWTXFmIn0="
     },
     {
       "id": "1579409057880735795",
@@ -3124,8 +3474,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMdzFaSTdHcmEvMzc2RjVreFJQZFlZTUtxaDA5M0l2eVB6c3hsTm5VdC9URWR6bXJuRzVnZjQ5YzlOdGNVY0lLa1BVTThDTHdsazFpS0d3SXJSclVBZ3EweFdZbnY4WDYzUEJ2cElKNWo0MDkzWC9HbWR6MnRpUFZLMVBPR2QrS3psQWJPMmV4S215Z2tYMjBOdXNtYWtjQVFOd09FWHlrejNqS2RTRDY4bm1SUkVUc1FBIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLNGI3UmI4SjJ3SzUwWDByQ2xQOXJuWkljMEhaT2MvdUZiNnJKQy9hd0ZqUjQ0cGttQVBVYTdyYTBmU1NmV2NCMVovUG5XQ2piYjJmbk0zV2hsSnNiOWh5MFJiclJhcGMyQ2U4dE85Z2RoQTcxWmFHUW1ZM05DWFBjSEt6eDVuNkhDcDlKckk5SSsrSFI5QllQcFUzNER3Qi9NWG12eWpuNUhFNEN1WUlwZjh3V2VhY3FrIn0="
     },
     {
       "id": "1560192198614458419",
@@ -3220,8 +3570,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMN3hYYWJmUE9aV2lodDhLeEwwNG5GdUVHcFpMeis0Q3VlbXhPcXMzWXFlQkwzcC9tc1o1dWMyZjVISTc4ZC9kZlp5S2w2dC9HRGxXWVQ0N01BZzg4a2k3WGt4R1QvSSt4Z3dhc2RndGZjWGNjSnBXTDZLNzZzazVFNmJqZ2dXOEszVTdFTktLZVpHSlBwODRES3piMHJFL1VvQnNQbEpwZDd0UCtQQVhYcmZZM1hKakVjIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLZVR3aXh6WWs2TWxDRDBkWE9oanJTcW1TS2M1ZGVoUnN4S3plSGlPR3RKdTBkUGxOSlJmNTI4OUxPUDNvbk1adHRJVHFSdzRsallsOFVxZTQ4cVpQdGpPcldTRkRFWUNLL1FCZ1IvMjhSVFU5a1Z5MSs5eWdTU1MvTXIrOTZWNnp4cUxhYkRuM1ArckpSejB3R05WWER6dFkrWlhwTTcxTHY5MXZZY1Nsd2VLbXQ0d3JYIn0="
     },
     {
       "id": "1582462618285645884",
@@ -3352,8 +3702,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLV3JjRHhJa2VTbG45MnN5RkxsQkE2eThVK1MwTDRkQy9ZREdWNkY1S20zNk45bUdjWnFsbWVtdHVQOElyMTd6dWx3S1JXZ2NLekViaU40b0gySnFObFRsS2t0QVNVbHR6WVRnUXUxYUg0Smg1cHBuMk9DR1BZa2xBaTZRdW5nb2hPcGtMOUdncGNQN3FnR1FhM011dUZ2VTMyQVd4ZXF5cVNZOTVOYnJhaGh1SFkvOUdiIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLbEpXcnFoSERsSG9xZVlxWFNnV3ZUS0JsYVZBOEVXZVVtaEwyR0x4UE41dGNsVGc0SjB3SVlRa1psQUg1Mkg0dlo3T1lZYkRYbUcvK1RwU0k4STc0c1FLZ1JibkRYY2ZFdUZGYVUxSElWM2VDWjJyUHRuVDRmcGwrNFMwYlB3NGFBR09DYWFnWGxMcjJCQVRFNGhmSzFhVitsKzErYnVqMzlCN2NZZkdpQllWK3NrL1pOIn0="
     },
     {
       "id": "1560194167760494653",
@@ -3460,8 +3810,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKSWJ2MlB6YWp3WDJFNnQ1aFVoTlllMlE5MTkrUWtQcDZaV2VYVFdOUUpSTmlXZTZ2ay9BZGVVK3MxcCtaUlBVT0luOUhaaGVCYTl2Q1BvMUNQOEFxZ2JqdjZzSElkUHVWKzhCSkxyc2JSRllhZnlyaEJqY3V4V08yWk5ZL2s2cVE2NUJOYmZGenpqYWxQd0xzY3lDdmNIcDlUT3p0T1BjL01iOXU1UEF5dEZGSTBDYlF3In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLdUVIOVU0aVJhRnVWQXovNXRZcnBIWVpoSXBqTGF0d3BjRFNVc05Ud1lITElGVDFjTGdxWkJXWm9KMUtJc29ubWl3dklUc2phVm55dDdudmdpMzI1MFhiZUZiNzlnakpuQ3NxR2RTNFhwcE9hNFJaQkhvUnFpdCtPWnJZOW5nQjJNWXV6SnBldGZnaDRyYm1kV1g5Qmx2U1plWVZSUTlDZUZiVXArOHdGbXZPdCtXT2NLIn0="
     },
     {
       "id": "1571943906050969661",
@@ -3604,8 +3954,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMZzhWbEZveGkvNWZaRDZRbGZYZ3lVa0dkWlhNRGhod2NUYm1QaTVmS1JveTFrWFovMGNmZEowd3hQQ0NMS2k5TjdseWNHZW5GOUVhNXJmcWNrZXp3a1NHVlRLY0JnRTd1UGxEeXRydDRHckpBVFFGL1l5Tlk5WFk3dnFPUHFlY1VSeHliL1ZmT3pRTDZzUlFXSU5RdGU4Z3FneGR6T0lleWhUdzVGWXdJbTdyQ2tQeTlGIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJbEFCRjh5Z1N4WG1kbG92WG1NWi9WZXlSYXo1ektqMFRVN2haZEVqNmQvcUhIT0Znb0tEMWoxeVFaK2cwMjMvN2l3SmgyWHl1b0F5d3c2YUlBMi9qcllZUXV5di9XMkpPc3FlL3JXU0JlMG80QjNVMnVoeDJ2OFB3c2NiaGU4eWUvNkEzL0poM2gvNVNhOVlVcUkzK2VnZzVPUU5YVTdJZUN5aHZRakhYa25FRHY5NVRaIn0="
     },
     {
       "id": "1565488165383573574",
@@ -3735,94 +4085,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMcnRZVHpISmtRbXFwU3ZHNk8xMnBRQklUQ3dvWEdoeW00Ky9BeHJobDFOSDdkTnQwMjZoa1ExWDNYRHAxR0RFTkNpTWJXYmFma2FmbU1YQUZQbTZkVS8yM2hQcGg4cDNYYW5YSHBvNWpGSlk3TWtnZFhUeWZnZTByZ1ZBUWFpMFlYb1dpc01VaWN4eDdPbU9yTGpuVVBpZXVzL1dKQStsTzlzRVhUMmlJbGo1L3dZcWJwIn0="
-    },
-    {
-      "id": "1570911530306773063",
-      "config": {
-        "id": "1570911530306773063",
-        "config_version": 2,
-        "starts_at": "2026-11-16T18:00:00+00:00",
-        "expires_at": "2026-11-26T01:00:00+00:00",
-        "features": [
-          15
-        ],
-        "application": {
-          "link": "https://www.roblox.com/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "id": "363445589247131668",
-          "name": "Roblox"
-        },
-        "assets": {
-          "hero": "quests/1570911530306773063/1570913270427160677.jpg",
-          "hero_video": "quests/1570911530306773063/1570913292560633919_720.mp4",
-          "quest_bar_hero_blurhash": "odYJOogHdIWUhlinFTCFBHU=",
-          "quest_bar_hero": "quests/1570911530306773063/1570913270427160677.jpg",
-          "quest_bar_hero_video": "quests/1570911530306773063/1570913292560633919_720.mp4",
-          "game_tile": "PLACEHOLDER",
-          "logotype": "PLACEHOLDER",
-          "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
-          "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
-          "logotype_light": "quests/1570911530306773063/1570913087559700590.png",
-          "logotype_dark": "quests/1570911530306773063/1570913087559700590.png"
-        },
-        "colors": {
-          "primary": "#4752C4",
-          "secondary": "#000000"
-        },
-        "messages": {
-          "quest_name": "Illegal Soccer",
-          "game_title": "Illegal Soccer on Roblox",
-          "game_publisher": "ROBLOX"
-        },
-        "task_config_v2": {
-          "tasks": {
-            "PLAY_ON_DESKTOP": {
-              "type": "PLAY_ON_DESKTOP",
-              "target": 900,
-              "applications": [
-                {
-                  "id": "363445589247131668"
-                }
-              ]
-            }
-          },
-          "join_operator": "or"
-        },
-        "rewards_config": {
-          "assignment_method": 1,
-          "rewards": [
-            {
-              "type": 4,
-              "sku_id": "1287881739531976815",
-              "messages": {
-                "name": "700 Orbs",
-                "name_with_article": "700 Orbs",
-                "redemption_instructions_by_platform": {
-                  "0": "PLACEHOLDER"
-                }
-              },
-              "orb_quantity": 700,
-              "premium_orb_quantity": 840
-            }
-          ],
-          "rewards_expire_at": "2026-12-26T01:00:00+00:00",
-          "platforms": [
-            0
-          ]
-        },
-        "share_policy": "shareable_everywhere",
-        "cta_config": {
-          "link": "https://www.roblox.com/games/126987974021910/Illegal-Soccer?gsrbx=1&ad_name=JQHLA154",
-          "button_label": "Play Now"
-        }
-      },
-      "user_status": null,
-      "targeted_content": [],
-      "ad_context": null,
-      "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJQitXWGVsMmFrTzQ4UTBkeWZqY3FRTnpZakQyOG1pZXN4NlkvQ3R0UkRnbG5wbmsvS0hQOXR6MnEzTW1vV1lHWkpyR1NENmtlUjZCV0s2d2hDbkM0M1pxbFZVZ3RaNS9GQVVOWS9qSmhMQmIycDBNOTUxRnRIRG9mM0p6KzVyb0R0bU1DcTJhS1RXTmMvMnpzZTFadXhaVEYvV1BnSXVvWEVjei9JVnc2UmpmenRzbW5pIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKQWhoM1d2dDlTWkp1SUsyZ2tPcnNUN09TYUlJSHY4WTRQZHkxSVpsK25ZVTEzUXNjc3pqQnBLTlhxWWIwMVk2S3RERVlHdFdTdC9rK3JiZ0hoQXIvbGVLTTB0QVNpamxCcXQ3N1ExejBFYXdvZFZpZkp1dTBheW9YcHdtenRUS0kxbjYweDgvZ1FGNm5BQ25RbVBacThJcmFZT2s0ZXhmc1RSWkNsSDF2ckZpcUF0ZVJkIn0="
     },
     {
       "id": "1554267506372255815",
@@ -3952,8 +4216,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKd0NVeDkzcERBTEZBZkV2ZW1VQTlSdFpqanFLeHVVbUV4bTVYdmYzaDF3WjBPVklxSUEvZW1PdUdzR2VRYzdkZ1RjSGpicEZrZzJGb1Y1YnNKRmlaM0hVS2gxcDdGdVVoNnpINE5SanFpMVJPQWlpM3h2enJwZ3F4SlZaM3htT0FXSTlLbHRGR1NnSFNZckRPem9SVkNqOVFycFkwaTFiMml4RUxFVk9Jck1pbEhiRGx6In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMalI1cW5LUlkycTdRSW4yZFFmOS9BZVZ4Mm1KVCsxcjJzVlM5ZndFV2Y5dnNCTEhkUi9vWkxDaG5rTzZvSGxnV09IUDJHd3g2eC92Q1FpU2M4blVaKzFEeGt3QXg3WWVVOGVGTUlPVVJQZDdmZHdadFVSU3puVXJFZnJ6STVBcnEvcjB4dE10ZkltRkM2YktFQjBNT1JOYXQ3eTNLWUVLUVVKT3pyT1h3Z2JMdURZWHpJIn0="
     },
     {
       "id": "1580333474475409611",
@@ -4047,8 +4311,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJYlo3U3pndkh3LzhQU3RUOVRqMzczRTNaQjlXeEJMYkEySWIzcVd6SmFtd1ptUVl6ck9xNStxb1lyT05keEk2SjFTRTZDTEFxVnBsYk41bzhoKy9yT0laVlhoemN6ZW9oRTc3N1ErUUhsMjJuQTJhaUNJSnV5RkE3NzAySzBGSS9RTHJySHdwOXVtb0YvbEJHRWVYSnBNbXVBeWI1Q1RWRkF4eHFoaFBKNHNmdEQ1YkdvIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLMjRFQU12TzFac2dTSmtrVC9iU1ptL1FiY291eUxRU2VFRHJCbzF5WWJjSGRraVpJMlp5S0hjcTJUZER0STBqU3JDdWxkbTFWemNjSG1FMDE2dC8yOWtCZmUybWYvZFAvaGlJWkVjRWFXc3Rja1ZCVUhMUWE3SmM2MUtBWUZtRXdIMlpNWmhhY0pZdldDbWlvZi9EMmsyekM3cENEdE1nSFlWak9GR3RkVjZ3aFYwREgrIn0="
     },
     {
       "id": "1582400868802756688",
@@ -4133,8 +4397,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLK2xXQmp3Q1I5SHRMQllVNXBlTUJqeFJQYlN4a29xY2lHVmMzcGN5dFdnYkMraWJwVXlSTEh3bUltT09veDQ2VkhiMklpeG9yQlFLcFNzTG1CeWJGcmRacHFzZlB4cW5aaG9wYy9HTDd3eDMveFZtdWFxaGx2d21yZ21kbmhkWldUMjJQU3ltWkRZYmYyWXRPZzUwREtWcGRtWDliMC9sS2ZMRDZEbUtFckgyNWZ0ajE5In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLaFVVQ0Q2cmxPdFMvU1dRdW42TkI0U2UyMjFMeXQ3UDNFWUl2NmtMR1pYTmE3dzkvVUJuS1Jhb2hGVkN4WVV1NzJMRm9IZjFRbGxidW0zTHQxalNBckVoK0dYVXpKckNGczI5K3ZtUnNNRkRjdmR1RWJqYlkzcWdycElrd24zbmUvUUxHcE5KVWcxNGQzYTAreDJuMVFHc1RMbDR1WFliMThrdG5sdWd3Y3RRRkdtd3RKIn0="
     },
     {
       "id": "1565572924973518929",
@@ -4271,8 +4535,140 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMbU45NGlrV2ZhczlIcExkYjRDM1paRmZKSWhSTTh3ckZOYWc3WDU1Q1llT3NuTCtRNzUyRCthUWordXkwSmw1V3Z0czV0ZzRpODJFb0lGT01YWTh0REhJZ2hGc29SWHc2RUNuNU9UdjJiOVZQZzlvbFdsWjlKMDNMSVNNbmFYYXNJUDZSMUt4aEtxTm1RWFZQTTRUeWd6VTRGakt3L2p0ZHBIZXdOd3pTNmFOcEdTM3VVIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLdlB2ZDl3Q2wyU1drN2ZXbUNBZDYyQVg4d2h2YlJISlBsVG5VODlsQm9MVHp5OWFrQ1h4bngyZW5jSDBqeW9HZXRZcXJZdGV0TGR0Nno0bGYweWRXZ2p5Mm5VbTRHZmp2NjhObWZ3a3RyMGp6VjA0bmN3SWJORjN4ZkNaR0RvbGtBd3BkdVJyS0twV3VZNEFlNWRweWxxM2xBSWltQUV3ckNFc3FBWXFrQVpPZFFmZ00yIn0="
+    },
+    {
+      "id": "1580336139208761425",
+      "config": {
+        "id": "1580336139208761425",
+        "config_version": 2,
+        "starts_at": "2026-12-14T18:00:00+00:00",
+        "expires_at": "2026-12-29T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.imax.com/movie/dune-part-three?activation=dune_part_three&utm_source=discord&utm_medium=paidsocial",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1580336139208761425/1580337507483127941.jpg",
+          "hero_video": "quests/1580336139208761425/1580646574466273301_720.mp4",
+          "quest_bar_hero_blurhash": "RQgCDIInQZedaIVQumIwewK1Zg==",
+          "quest_bar_hero": "quests/1580336139208761425/1580336762629263431.jpg",
+          "quest_bar_hero_video": "quests/1580336139208761425/1580646574466273301_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1580336139208761425/1580337220781608991.png",
+          "game_tile_dark": "quests/1580336139208761425/1580336907206922250.png",
+          "logotype_light": "quests/1580336139208761425/1580336856078225448.png",
+          "logotype_dark": "quests/1580336139208761425/1580337439820615732.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Filmed for IMAX",
+          "game_title": "Experience Dune: Part Three in IMAX",
+          "game_publisher": "IMAX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 14,
+              "assets": {
+                "video": {
+                  "url": "quests/1580336139208761425/1580337533001269278_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1580336139208761425/1580337533001269278_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1580336139208761425/1580337533001269278.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 14,
+              "assets": {
+                "video": {
+                  "url": "quests/1580336139208761425/1580639854734082098_1080.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                },
+                "video_low_res": {
+                  "url": "quests/1580336139208761425/1580639854734082098_720.mp4",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                },
+                "video_hls": {
+                  "url": "quests/1580336139208761425/1580639854734082098.m3u8",
+                  "width": 1080,
+                  "height": 1920,
+                  "thumbnail": "quests/1580336139208761425/1580336762629263431.jpg"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-28T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.imax.com/movie/dune-part-three?activation=dune_part_three&utm_source=discord&utm_medium=paidsocial",
+          "button_label": "Get Tickets",
+          "subtitle": "Experience Dune: Part Three in IMAX"
+        }
+      },
+      "user_status": null,
+      "targeted_content": [],
+      "ad_context": null,
+      "preview": false,
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLYUorNFh2ZDF1Sk1lZTAyOFNqbWlvMmFXVGFWRnczUmxEMGJteDN4SFQramdsdGp4cGdEQXRDWUpjd3JxeGJrejJIVnR4aWZIbWtOV1lXZ0ZYeDA5THVMdjNKWDRhT2hOYnAyNjFxR25pNnEzOWkvRWpzTFBoQVZMa2RzMndaWUlxNy9tbjNIYklINVdKamoydjh4SVh3YWIxalhLNWFXQSt6c0tBaUlzMlhFSVp2Nk9uIn0="
     },
     {
       "id": "1582243620306690138",
@@ -4376,8 +4772,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMOFk5aXlLdk54Uy9vOERIMGNkUmZyMDd2dzRRUnhuQ0VDRFhvWEVPaFNuRkF3VzU5dnkrcUlIbkRaRFFncDVpSW8rTVdUY3R2bFcrQkVtTHpIcEdHYXFNa2F2VUl0TkZNRG84UG9KTXRoUFJBWUVvSmJVNHhkU2FxUnhsY0I3Vkl0V3pVYytZWFN6b0IrY2t0MjVnSDhKVG5zQXBNYmxFYTlDcEZ1djJnNmp6dkJUdlJOIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJNkJyT2NwZWppdzR6N0Jad2Y2T0ZvWFZvMjUxY1lMQnBTZ0crMXJWWWM1cmJsaG9VZDJOSDZoRk9MdC94dVlRcUFiUzhvTm9HNGp0ZGN0Ukgxek5PM3RmSWN5cER5UTZLNVhmWnRxQ3lYQm9sMXJ6T1pKSFl1UWkvaGd3ZmtmOHJEZmtmRHk0WEUxUXBYYTcxYVl0YWhNNzd5Rjl2R3kyVXJxaGNmbGhTdW9GekxMOGtxIn0="
     },
     {
       "id": "1582767855588610139",
@@ -4513,8 +4909,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJOHZLTUExdHlLLzFsUG5BWHRKN1lLMisrVlRxcGd3Y1ozNDVmemswZk56OG1VSmhOd2EwRkpNaWhOV0VyWXF2bGR3ejhPZlBqYVZSMnBKY0szZ1d2TFo4WFNxNXB3N2plSkNDbEViRFduVlRRZndlZ20raFVEVllGQjdSdVNTSmV4MlRQNXBBTmk5TnRHSG53allKeC9rTU56WXFSYlJFaFVNQ202d3E5S0c1b0ppMVFzIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLaXp6MmZ3SExWcnlpSlBxcmhIcHp2T2lJMTBxcjVPUlY1b3BNaFNPUnhMeEVXTzk2WjlJY3FJTm91RFBVellTbUx1a0luUVBmVUIySHMyc2VyUG1UNit1aXNmazB5OS9oYVJzVUdENDh4dWpiZU9vNWJYMGo4dHhYbDNQMUdoc0M1Q3F1UFY0YVkwMjVyeTc1OEhxR0paWGNYY2ZMRmZRak1uYndEcVNndmNSb2U0M1E3In0="
     },
     {
       "id": "1570909576147243100",
@@ -4599,8 +4995,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMTkJFMzFGb3hmUnhMcllrNkYyQld0Wk9HWHpRTFc5Qm5TbXZjaVZxU1dMMUdyRkpEeG5LVjVwbUNSdExreG0zdE1PNG9yaHNWQVZodTlzR0RPb2dueUduQitiejN0cnk1TUdIdmhUS1crZ3BQOCtBdWVseUxPZ2hNaEI4RWRVWndDMXU1eUs3bWsrQlB6OXVXVTMwSDMzRjN5Zk9EVXhvZE41bXlxdldvUk9QYkphYStmIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMd1UvaGx4WVVBY1JuMWJCdVYxRUhxcXhndDJlYWJOd0Yxam5uekJzbUw1K1lCVkkyc0pjZzFOaGdTS0dLYU4wL1ZwUVRjLzJoRTR4VUp0azgyb3JrQUV3YVpZRVRQRkRGaXMzVm4yOWpBNWF0b0xBQ0gxRkg2RDlpRDhpaGhkZ1kxYW9YcDFTekJULzhQM1Vuc29hQjMwUllKbEkrNThPWWh4WHpkQjNiaEFLTFc0SVhQIn0="
     },
     {
       "id": "1569875293647143013",
@@ -4731,8 +5127,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKSy85ejFTM1k1ekwxaElxN3p1ajVTM09LWTh5ODNLbUhtanVpdmJwdlNmdE5kK0tGVWlpYnMxZVI4MWI0RTJMVnZQd2pCZDlpeVpTQjBUTzFxZVJnR3lnU1BIM0RSdlhJZEhNc0dWTFpYTW1iMTE0RkhXL1pwemhXMDFHblZ3QzdOcDZmc2hMdEhNSWdGbFdJTmFHMEFrc0swRUkwQ2hibWJMbEUraGJLRWo4UmRCME5VIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJTEp2QmdqdkFraFlBSXJmdmZBWDBmU3VZZEU0NDFQMHdHL3RMK2FCTENCcm52ek5zWXM0MXR1QnJkWnZ3TVNrVCs5UGg3TkUremJ5N09hbElyZWg2WlpJT2luTmx5TGM3L29EM3FxOUVsK3JVYVhzWVNaeG9yZG82YTN4OGlINXA0cGQ3S2pQdERKNDZaM0s5VUt3TU1vOE9LYnNvVFlFTXFmcEdwWkhPeVJ1VS9FYlkwIn0="
     },
     {
       "id": "1582146967524614246",
@@ -4863,8 +5259,139 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMSHVWWkFnUHZSd1FSTVZ0Y1dzMWU2M09XRG05Y2J5eTArRG5memhvY1l6QVB4VmhWZnByclgrTXlScU9GbDFXV2RCWVZEN0cwak8xTk5tS1lZTTM1WHU5Z21FejBVNkJJVmVpZWIxMkdBeWo5dU9reFJQQTR0SXZCdXNaMkFOMi96TVVBeEVCRkl2cFVtNTZnQ1JvK3UrZWpnbFk1Zi9EZ2hFK2pITlZRY1lWcUhxSzUxIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLeElvRno5NmpmMWpKbVdlek9sZEhRVnFjYStDYURHL0ZHL1I2QWV6a1BISGUxODY5QVR2KzZkVWpOUXBuNUhIZzlIazlqdVlGNGNWNkwwaXExdURSbXZMQkxGUm0zdTVtR3ZiUllPU0twU01NOVBuM1Q2cnBXUThlTU53M2hZbE9uOVJYd3VPWkFRUE4zUG8wWW9wdDF0ZFozRzR3cFRiUXU3SnRIbllPRE1nd1pVRG9UIn0="
+    },
+    {
+      "id": "1573128124378390630",
+      "config": {
+        "id": "1573128124378390630",
+        "config_version": 2,
+        "starts_at": "2026-11-24T20:00:00+00:00",
+        "expires_at": "2026-12-07T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://www.fandango.com/the-hunger-games-sunrise-on-the-reaping-2026-240138/movie-overview?cmp=ST_Lionsgate:HungerGamesSOTR:Discord",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1567441774820065380/1567443278289313932.jpg",
+          "quest_bar_hero_blurhash": "GTgKCoQ1dsZfeIZ2MIQCdmo=",
+          "quest_bar_hero": "quests/1567441774820065380/1567443278289313932.jpg",
+          "quest_bar_hero_video": "quests/1573128124378390630/1574862741846360195_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1567441774820065380/1567443432710864946.png",
+          "game_tile_dark": "quests/1567441774820065380/1567443432681771028.png",
+          "logotype_light": "quests/1567441774820065380/1567443367418138775.png",
+          "logotype_dark": "quests/1567441774820065380/1567443367489568778.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "The Hunger Games",
+          "game_title": "IN THEATERS NOW",
+          "game_publisher": "Lionsgate"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 14,
+              "assets": {
+                "video": {
+                  "url": "quests/1573128124378390630/1574511257476661312_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1567441774820065380/1567443299784990861.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1573128124378390630/1574511257476661312_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1567441774820065380/1567443299784990861.png"
+                },
+                "video_hls": {
+                  "url": "quests/1573128124378390630/1574511257476661312.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1567441774820065380/1567443299784990861.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 14,
+              "assets": {
+                "video": {
+                  "url": "quests/1573128124378390630/1574511257166413916_1080.mp4",
+                  "width": 607,
+                  "height": 1080,
+                  "thumbnail": "quests/1567441774820065380/1567443299784990861.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1573128124378390630/1574511257166413916_720.mp4",
+                  "width": 607,
+                  "height": 1080,
+                  "thumbnail": "quests/1567441774820065380/1567443299784990861.png"
+                },
+                "video_hls": {
+                  "url": "quests/1573128124378390630/1574511257166413916.m3u8",
+                  "width": 607,
+                  "height": 1080,
+                  "thumbnail": "quests/1567441774820065380/1567443299784990861.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-06T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://www.fandango.com/the-hunger-games-sunrise-on-the-reaping-2026-240138/movie-overview?cmp=ST_Lionsgate:HungerGamesSOTR:Discord",
+          "button_label": "Get Tickets",
+          "subtitle": "IN THEATERS NOW"
+        }
+      },
+      "user_status": null,
+      "targeted_content": [],
+      "ad_context": null,
+      "preview": false,
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJcG1tMDFXbFdvY3JyZEZtNVhFRVU0c2xUSHJKcWNmdUhidEZ0alo3SGRha3ZrU3IwU3ZPN3BGNmpJTU5ZazBpVWtlQkhERTl1aFRaNG14RlZrVVZodWpwZkV2WUg3dUY4MnBZdEVNaUpGcmtLT00xY0ZDajRvaVBOVWNIQzY1dk5YUnZPaWxoalZwTmh6V205cWdwS3FNVThPVnVJQ0tKNEp1VnhWRTNpMDJ3UmNVbENTIn0="
     },
     {
       "id": "1580244351282585722",
@@ -4994,8 +5521,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJM2RUTHpJR2Ivb0dkb3gzMjlUc0p2Sm14dnZhZVIyT29ydmZrR1ZzQUJ3SWxVTkZHK3RBTUhCL0cxZDlNbHpOeWlGaTE0KzN3amFEM3kwQWRyTmVJdTU3SlJhZmJ3QmxjcTdxSStKaFN0TW82MG1na3ZRNDFVbGNHbGt1Y29EandmNG9Cdm9xbmRtaFBXaytxem1UZjVDMjF5OTJubFBDQUpxQW0zMnFWNFJwcjgzMFp2In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJWHE4b3E3TEJvU2JwSnY3aXhwcEM2N25GTnJ6K3ZaQWZNb0lHdUdNL3UzM2x0dWx5SDhCdWtCV290WEp4dGl1UXEwMk9wMjBCa3BQUFl3ZVdURnZBK1V5Q3ZSaUhIZDZkbDBNZ2dWMUdETjZFUjgwZ0djZC81b0JHZkpFaVFxMnFqdjFBaW9mTjVQakNPaFdzazNXa01jbXhnQm40U1o4ZUQ5WEttbkRXY09aT1FHSzJYIn0="
     },
     {
       "id": "1579519368201638119",
@@ -5126,8 +5653,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKWUFEZTF5QXYwTERyQTJsbzJrNHZyM3hEYm42bHh3TFdDeGZZSDJ2ZGRocWQ3WE41SzUwQnhlbHF6TzRzMGlpUjZKbDNXSEVUM3pPallUZ0VWNzBnQno2Skg3NStPdEMzYjlqMithRjljY0JTQmFTenVPS21sczQ2SXl4L0EwdDNwc0ZxMzYza21FRjM2cml2b29oaHhyODFjUUkwREJOanN3RXQxRDJVdGdEQmVYU0lEIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMRVA5UVNQS2pqUVBWR2Y5Q1liaWk2ZjEwcDVvVlZRQXNGOUllaEpueVRSaFFnM2xpU0g5VmN4bWZJdHoxRlFRcjlqTnVmOTl5aWIxbThYZlo2UCswRWN3WTZQTDI1dzY0aXBMZ0h2V0pNSnJna3JLNld6Z3NjS3JiU1hCdG5iT3lsNnBoSUZhVzY5WG85ZzVuNDNLck9IWUdta0NsbXk4S29ubHN2S2NlcUR5alhualBBIn0="
     },
     {
       "id": "1578127589820731623",
@@ -5258,8 +5785,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLb2ZkYUZXVGNlVDZiVzZIK2N1YVdxZzVXei9EbitYbHVnd3htQ1dnUXZxemtlclBkbDVjOUtiQXpPc0ZvWTVLOFM2dEhWMGdPYm9pMHNIR29uZWRjRXZRcWhiak9DYVlpOVZwTkZlNXNWYWc0M0ppandTZXA2dzZkYWhsU21JbWZXa2k0OVZYdHMydVo0eEZWcHhmVzFPUFlETmxaM2hOMDVsVzJIRCtPS2RnQ2FMQjFYIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKN0V5Ly9CMFZPTTE2TTd2T0lKK1c0ZEJ0dHhOUEZRKzl2ZXBoeksveWF1aFRDbmdRaUROREIrckY3UE5seVlTb0xSTndnYlM1bkY3T2xwNTN4RkUxL3RJdDVQT25UZVdEMWtUejQvNzBRUlRtRVZid3FUQkQwTjBYdkFwRitHVXJGQUNhdnUrUDZOUUQ3bjNPd1ZZR3c5K3MxbVd3aTdBcTBFMkVDRiszczNFNWRwNFdHIn0="
     },
     {
       "id": "1582246558433542254",
@@ -5390,8 +5917,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJU2tBZWdOZjBaNWFGYmMyT3FsWkFPTVF2OWRIQ0NmWUxmN3NxUG1GZVhTSGNpSEtxa25Vd2hTNmJQK1l2R2lYZ3k0QVBlSEQ4TG4wUkh5bEs5WE9vU0xDOUptNDBURmxLTmxoT2cxSHRwVGswWHVUMDRMaERPZWE5aHNHYy9GSGMvTnV5QTlTMDZzK3I0SnJIcWpBaXFwblJvU1hOK0JPaEtxdjI0cm52NjZ3VmdGb2ZEIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMcTYzMnA1dE5zNUdUc0VtRUJCbEtmTzR6elIweUh4T21tdWxBelBlV0dPRmRxcnFvN3RlVHRZQmFDZTlNaWduUG55V0hyaGYrRUxJS0MxeGxXc01Ia1JmV2o2MTFiWHYzSHo4WE8zMFJPTjVXRjdIODdNcFE3RGc1VHhJR0VIRDJMYjYzL0x5dTlldUdYZVRiZGFCNzJoR1ZkRGJ4SkphS1BnUndMMUkzdFpPVUpjd2dHIn0="
     },
     {
       "id": "1562498875032473711",
@@ -5476,8 +6003,231 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLVFdXRmk2b1NZZWRkdUdQaHRKUUIzVTQ4bXF3Yjg2SnRWK3Yzd2t1UnVLcjRMbE1MUDIrOS96bEVhcGJGOENLOTUyeFZCNVlDRTZXUXBSNDJvV1hIOGZoeU93K0hBR2swTmw1SldhZkZtb0hxZ3FjTldFaTFzQ0dUalh2QkpwVjJybUgxVDVQL290d09lbEJIRDdKVmFWZjdzbjRIeVJmRG1xRUlQV1BOeEdiYko1OXUvIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dJbkVVRXVjSFhYTm5GNkF2V1lPdEZNWEZBV0JlTGxqV2pvMTlFblZHZnZSNlNseVBTTnZQMUdEVnVQNEQrMXg0VWE2dklPZW9sV1VFWXBDTzVySnZFMkR2VXdhTTB3Q0Vya09HRmFZaEE3OWhMYW5vMkJ6QlZzOStTNTNvbTBzRG9tQlhza2VDMlV6SzlkVktZS1Q1RGMwa1ZpeExmbWdQY2kvdE45aklFRGY4eFV0cUt5In0="
+    },
+    {
+      "id": "1579504872821362799",
+      "config": {
+        "id": "1579504872821362799",
+        "config_version": 2,
+        "starts_at": "2026-12-08T18:00:00+00:00",
+        "expires_at": "2027-01-01T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://osrs.runescape.com/download",
+          "id": "1180205756998488064",
+          "name": "Old School RuneScape"
+        },
+        "assets": {
+          "hero": "quests/1579504872821362799/1579512738538070109.jpg",
+          "hero_video": "quests/1579504872821362799/1579512982843424869_720.mp4",
+          "quest_bar_hero_blurhash": "DygOFIYIt2mIdoiFeXf1dItPlg==",
+          "quest_bar_hero": "quests/1579504872821362799/1579512460925345874.jpg",
+          "quest_bar_hero_video": "quests/1579504872821362799/1579512982843424869_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1579504872821362799/1579512277709627432.png",
+          "game_tile_dark": "quests/1579504872821362799/1579512277709627432.png",
+          "logotype_light": "quests/1579504872821362799/1579512350359289896.png",
+          "logotype_dark": "quests/1579504872821362799/1579512350359289896.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Old School Runescape",
+          "game_title": "Old School Runescape",
+          "game_publisher": "JAGEX"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "PLAY_ON_DESKTOP": {
+              "type": "PLAY_ON_DESKTOP",
+              "target": 900,
+              "applications": [
+                {
+                  "id": "1180205756998488064"
+                },
+                {
+                  "id": "1162151882039504916"
+                }
+              ]
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 3,
+              "sku_id": "1579611434147512330",
+              "asset": "quests/1579504872821362799/1579611665702592542.mp4",
+              "asset_video": null,
+              "messages": {
+                "name": "Gnome Child Avatar Decoration",
+                "name_with_article": "a Gnome Child Avatar Decoration",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "expires_at": "2027-03-02T01:00:00+00:00",
+              "expires_at_premium": null,
+              "expiration_mode": 3
+            }
+          ],
+          "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://osrs.runescape.com/download",
+          "button_label": "Play Now"
+        }
+      },
+      "user_status": null,
+      "targeted_content": [],
+      "ad_context": null,
+      "preview": false,
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKc3Y4cEw3TWdsWVYxSjdTSEJ3b1hPdGFIRG53VXFNMWVoc3dlZUtXQnhkVWg4NUhLRmNWdHdVdENWVFNRbVlTM2R3TzRxOVpEeDRPTXRTN3hzSWdBK1QzSFNCa3VhQXBzNi9YZU1uTW5xUUUvZVVRb2ZteFFZRXZTazduWkRoWkF1S1k4L2l3dm5DM01wdUtQNU5OK1ptZmJRQ0VJN1U2NkpRSG5uMnBmdUp6cysvZ0xmIn0="
+    },
+    {
+      "id": "1550194203613462641",
+      "config": {
+        "id": "1550194203613462641",
+        "config_version": 2,
+        "starts_at": "2026-11-23T18:00:00+00:00",
+        "expires_at": "2026-12-21T01:00:00+00:00",
+        "features": [
+          15
+        ],
+        "application": {
+          "link": "https://ad.doubleclick.net/ddm/trackclk/N1072492.3866164DISCORD.COM/B36301544.452360517;dc_trk_aid=650892657;dc_trk_cid=264945399;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=1;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+          "id": "545364944258990091",
+          "name": "Discord"
+        },
+        "assets": {
+          "hero": "quests/1550194203613462641/1567253750534643874.jpg",
+          "quest_bar_hero_blurhash": "mukKHJB4iTWEeFeAaH6kgF4L5w==",
+          "quest_bar_hero": "quests/1550194203613462641/1567253867702263828.jpg",
+          "quest_bar_hero_video": "quests/1550194203613462641/1567253927592726551_720.mp4",
+          "game_tile": "PLACEHOLDER",
+          "logotype": "PLACEHOLDER",
+          "game_tile_light": "quests/1550194203613462641/1562260466460270592.png",
+          "game_tile_dark": "quests/1550194203613462641/1562260466460270592.png",
+          "logotype_light": "quests/1550194203613462641/1562260472974020702.png",
+          "logotype_dark": "quests/1550194203613462641/1562260472974020702.png"
+        },
+        "colors": {
+          "primary": "#4752C4",
+          "secondary": "#000000"
+        },
+        "messages": {
+          "quest_name": "Power Up Your Play",
+          "game_title": "The power to be epic on the go",
+          "game_publisher": "Nintendo"
+        },
+        "task_config_v2": {
+          "tasks": {
+            "WATCH_VIDEO": {
+              "type": "WATCH_VIDEO",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1550194203613462641/1578473331429220553_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1550194203613462641/1567565413162684526.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1550194203613462641/1578473331429220553_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1550194203613462641/1567565413162684526.png"
+                },
+                "video_hls": {
+                  "url": "quests/1550194203613462641/1578473331429220553.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1550194203613462641/1567565413162684526.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            },
+            "WATCH_VIDEO_ON_MOBILE": {
+              "type": "WATCH_VIDEO_ON_MOBILE",
+              "target": 29,
+              "assets": {
+                "video": {
+                  "url": "quests/1550194203613462641/1578473331429220553_1080.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1550194203613462641/1567565413162684526.png"
+                },
+                "video_low_res": {
+                  "url": "quests/1550194203613462641/1578473331429220553_720.mp4",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1550194203613462641/1567565413162684526.png"
+                },
+                "video_hls": {
+                  "url": "quests/1550194203613462641/1578473331429220553.m3u8",
+                  "width": 1920,
+                  "height": 1080,
+                  "thumbnail": "quests/1550194203613462641/1567565413162684526.png"
+                }
+              },
+              "messages": {
+                "video_title": "PLACEHOLDER"
+              }
+            }
+          },
+          "join_operator": "or"
+        },
+        "rewards_config": {
+          "assignment_method": 1,
+          "rewards": [
+            {
+              "type": 4,
+              "sku_id": "1287881739531976815",
+              "messages": {
+                "name": "200 Orbs",
+                "name_with_article": "200 Orbs",
+                "redemption_instructions_by_platform": {
+                  "0": "PLACEHOLDER"
+                }
+              },
+              "orb_quantity": 200,
+              "premium_orb_quantity": 240
+            }
+          ],
+          "rewards_expire_at": "2027-01-20T01:00:00+00:00",
+          "platforms": [
+            0
+          ]
+        },
+        "share_policy": "shareable_everywhere",
+        "cta_config": {
+          "link": "https://ad.doubleclick.net/ddm/trackclk/N1072492.3866164DISCORD.COM/B36301544.452360517;dc_trk_aid=650892657;dc_trk_cid=264945399;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=1;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+          "button_label": "Learn More",
+          "subtitle": "The power to be epic on the go"
+        }
+      },
+      "user_status": null,
+      "targeted_content": [],
+      "ad_context": null,
+      "preview": false,
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLWnlTUmpqcFhLQStzSVhNQXlueWE1TU56bk9YcXlSZEZxYk9WUXVrRE44VWZLeTJaMTRaR2dvZXk2M0Zsa01BeDhGZHFyNmozM0xnbGx6TzljdUE0Kzcrb0QwVFUycUlkQXhnNU0zMjVEdmxvdVF4YnNCV1Fya0VxNlBVeThsSDJ6SEZkckRrZjlBMkU0UVA0b3RwWUVKNmg5VWtMY3BnNVpmNmxyMXBQQXBLN2ZsM2gvIn0="
     },
     {
       "id": "1580666933488124146",
@@ -5608,8 +6358,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLekx6YWVwTkE0a3lJWUZORUZGUXVXTTN1T1M5Z0FqSmZTVVUycjAySk9QVmZtM1NWMnhka0ZHUExkd2hDK0p3R2xoRGpPOCsrd2hHeWpBUzlHcnVEZmdXQWg2bWpSRHJ6RDlqUysyK0FZYzRMN0NSVmVING9wYmV3bVlPTUF2S1lXTSsyaWp3SEdDcFFxZEdtTU5SU3dudkdtUGNhTlNRWUFjbU9RYmxjc0tUTGNHOWpNIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKaVhac25oeUFDZTVaWnRiZnQzbzQ0b253ZE04S1BsTkwxTGVXSGUwSVh0Rnl6bkVodUIyU1ljZmorT3NIUGQ0QzFIOEVyMDFaZk9FQWZ4Q1pFS3BqaGVTelBOZFgxNDJYQXVsYzZWMEVXdUdlc3JLU1dKWXpOSHFzRVl5d2JPVmc0OUJ4d09HS21QaFhoQ0J3bUJHSmdVZ2Z6b0NnMnRWTFpWc2VTUmN3eXlXaHBwaEwrIn0="
     },
     {
       "id": "1573283495755645048",
@@ -5704,8 +6454,8 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLZkx5SGt0ZDFxYmpjWDVKUkp4MHllVVZSdzJGWnlnT05rbEQ4d2NoaWxtSTJLV2R0RTNDdlVpK08wOTFJSTlYSWhMNjRtZGY5dDZtTlhIRnZUd2lnV204Rng5UHVYY1JLZUQ4WmJYMHUzYVk4SWUwK1BKZVNDY1NlbHJPZk5IbzNIeUhWdzhJUFI4U0lSL2MzdkJmRUVLUU1tZkNFRldMbnlTM29KaStjenQyTHBhN2R6In0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLOE5UdEQxcEFTZWFTNUVpRkV5ckNpRjdVOXRGS1N1cENkUkVPVlZvcytza2ZzRjArLzdDN1JJTDA2RVhIRWlpajFBcVVVTDJqSUpUaUZmNzAwWVpnOUxZRFZLWlJhdURFaENHQUN5cGZvcnRoVHJra0JYMmhkT2lZUUtsb25wdkVYWmlBRWo3QzkvNUo4RkRIaW92SDVaWHdHbURaK3RPQUN3aFBoMzcxeldPU2ZqZk9aIn0="
     },
     {
       "id": "1575022747086626938",
@@ -5808,19 +6558,16 @@
       "targeted_content": [],
       "ad_context": null,
       "preview": false,
-      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKR1RVM25WUU5iaWhpMWdLUXpFSytJMDA2TzFNdkExQ3FzS0RzbC9NNjFWL0R0b3JTNUZ4RmVJa2xBSVJUc0c0cHlaRUJveWNRell2WjJHWm9EN0JCbE0vMUViM01ldTdBdVNoMlVqeDRaYjJlVDg0LzZQSnhySTl6Ulc4YnZuZXpaK2J0UDJQQm1iQmhteGRCcDdiT1NHV3paOU05bE1IRVp6aWM9In0=",
-      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dLU1NOVGVRWnJTdXFtVElSazFOYmZ5NG1zT21zbXppOSs1aEpvN1kwN3Z1OVBGbDUyMlIyWmxZbmJLa0JkVks0em5wWDhhK2hWNC94cTV4M1pmOUc2UnVRcVNNUnBvSjhlQm1WV1FaUXRCclBZWG1LMzE3N2V2VzJZN0tVakpCdVMzNm9aemNnN0gzWHoxVnpZT0lJamhlbXZRRHZrUXlPOVVsY3BKbm9oeUZ0MFNKRTRxIn0="
+      "traffic_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dMekZJcFNGMGRsSjBna1ZKUzdKMzU4YngwR0xQdmlCUXBpQ2k3MHliZ0pWYlJ3M2tmTnFHL280Sm5EZmFPZjRLOWRJQmhWeGZwSk1WZUljVW04YSsyVk1sWEQxNGhBUXFRVnFZRUd4ODV4dSs3OEVpQmw0d0k1eXk0bGlFSk5SbGYrQm8xemM2QTAzbVdjMUMrMG9XakZtYlRrdFMrVUg4MTdBWXc9In0=",
+      "provenance_metadata_sealed": "eyJrZXlfZmluZ2VycHJpbnQiOiI4ZGUwNzVmMiIsInBheWxvYWQiOiJBWHdMd2dKQWJNWnV2MFRUc21nemVIR3RtNEtvT3l0ZmFoSG0yVUdmckQrSG9MVGhQL1NyVm53NW1rMkgxWVRKMk1sZnJxWDVxOUo4QWRJSVpnTWpQbnJaNTk1KzNiWDRhTDVJK3N2c3owYklHVzYwbHVzU2ZKTWNadjJEakpRdUZyQlBETzlYMkxJVi9JMm9KUkczYzNpRG1ha29xYXlSMllwVG5aYis1QjlZdGd6cXRwUURMaG5IIn0="
     }
   ],
   "excluded_quests": [
     {
-      "id": "1553899592100085760"
+      "id": "1567922849824636928"
     },
     {
       "id": "1570873395866767361"
-    },
-    {
-      "id": "1567922849824636928"
     },
     {
       "id": "1577077433197404161"
@@ -5847,15 +6594,6 @@
       "id": "1554596155680100372"
     },
     {
-      "id": "1568040462269288469"
-    },
-    {
-      "id": "1568040711310282773"
-    },
-    {
-      "id": "1568040941644816405"
-    },
-    {
       "id": "1570869734818324501"
     },
     {
@@ -5875,16 +6613,10 @@
       "id": "1552904206590156840"
     },
     {
-      "id": "1567611163867619369"
+      "id": "1564289262151540776"
     },
     {
       "id": "1572420606723362858"
-    },
-    {
-      "id": "1578063535047450665"
-    },
-    {
-      "id": "1564289262151540776"
     },
     {
       "id": "1581996394657488936"
@@ -5893,19 +6625,16 @@
       "id": "1580152409630441513"
     },
     {
-      "id": "1568025226791493682"
+      "id": "1567548895645405234"
     },
     {
       "id": "1572288120727142451"
     },
     {
-      "id": "1567548895645405234"
+      "id": "1572086779056496692"
     },
     {
       "id": "1572087680496574517"
-    },
-    {
-      "id": "1572086779056496692"
     },
     {
       "id": "1568041238115131453"
@@ -5956,9 +6685,6 @@
       "id": "1570873659835424850"
     },
     {
-      "id": "1580336139208761425"
-    },
-    {
       "id": "1582445002368356434"
     },
     {
@@ -5972,9 +6698,6 @@
     },
     {
       "id": "1572384885283233885"
-    },
-    {
-      "id": "1568040098199511132"
     },
     {
       "id": "1580750601606660189"
@@ -5995,9 +6718,6 @@
       "id": "1572384460580589671"
     },
     {
-      "id": "1573128124378390630"
-    },
-    {
       "id": "1572687341787553893"
     },
     {
@@ -6007,22 +6727,13 @@
       "id": "1550193977830023278"
     },
     {
-      "id": "1579504872821362799"
-    },
-    {
       "id": "1555627739224997999"
-    },
-    {
-      "id": "1550194203613462641"
     },
     {
       "id": "1575538030712987759"
     },
     {
       "id": "1567609635962101871"
-    },
-    {
-      "id": "1569427099574468719"
     },
     {
       "id": "1560148026796933240"
@@ -6073,16 +6784,13 @@
       "id": "1567613747357417633"
     },
     {
-      "id": "1567611962655772834"
+      "id": "1582454187948638369"
     },
     {
       "id": "1577799880162680995"
     },
     {
       "id": "1570507153083474083"
-    },
-    {
-      "id": "1582454187948638369"
     },
     {
       "id": "1559615920190529706"
@@ -6092,9 +6800,6 @@
     },
     {
       "id": "1578058986450722988"
-    },
-    {
-      "id": "1578221554142285997"
     },
     {
       "id": "1573024144541483188"
