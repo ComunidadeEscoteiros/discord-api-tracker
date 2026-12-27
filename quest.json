@@ -49254,7 +49254,7 @@
     }
   },
   {
-    "id": "1557483117667950642",
+    "id": "1554217495173271572",
     "config_version": 2,
     "starts_at": "2026-12-27T23:00:00+00:00",
     "expires_at": "2027-01-10T22:59:00+00:00",
@@ -49262,29 +49262,29 @@
       15
     ],
     "application": {
-      "link": "https://app.powster.com/universalstudios/werwulf-intl/fr/",
+      "link": "https://www.universalpictures.de/micro/werwulf#iframe1",
       "id": "545364944258990091",
       "name": "Discord"
     },
     "assets": {
-      "hero": "quests/1557483117667950642/1582836484023783606.jpg",
+      "hero": "quests/1554217495173271572/1582841704673976563.jpg",
       "quest_bar_hero_blurhash": "RRgGDIICTleyOHp5hmcDszlAig==",
-      "quest_bar_hero": "quests/1557483117667950642/1582836484061528184.jpg",
-      "quest_bar_hero_video": "quests/1557483117667950642/1582837328479649833_720.mp4",
+      "quest_bar_hero": "quests/1554217495173271572/1582841704619188334.jpg",
+      "quest_bar_hero_video": "quests/1554217495173271572/1582842223404257300_720.mp4",
       "game_tile": "PLACEHOLDER",
       "logotype": "PLACEHOLDER",
-      "game_tile_light": "quests/1557483117667950642/1582836483520331936.png",
-      "game_tile_dark": "quests/1557483117667950642/1582836483520331936.png",
-      "logotype_light": "quests/1557483117667950642/1582836527560401148.png",
-      "logotype_dark": "quests/1557483117667950642/1582836527405338756.png"
+      "game_tile_light": "quests/1554217495173271572/1582841704632033380.png",
+      "game_tile_dark": "quests/1554217495173271572/1582841704632033380.png",
+      "logotype_light": "quests/1554217495173271572/1582841704644354170.png",
+      "logotype_dark": "quests/1554217495173271572/1582841704627572757.png"
     },
     "colors": {
       "primary": "#4752C4",
       "secondary": "#000000"
     },
     "messages": {
-      "quest_name": "WERWULF : LA BÊTE MAUDITE",
-      "game_title": "Le 6 janvier au cinéma.",
+      "quest_name": "WERWULF",
+      "game_title": "Ab 7. Januar nur im Kino!",
       "game_publisher": "Focus Features"
     },
     "task_config_v2": {
@@ -49294,22 +49294,22 @@
           "target": 29,
           "assets": {
             "video": {
-              "url": "quests/1557483117667950642/1584588090280906903_1080.mp4",
+              "url": "quests/1554217495173271572/1582841666891685969_1080.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1557483117667950642/1582836483482460220.jpg"
+              "thumbnail": "quests/1554217495173271572/1582841704803991692.jpg"
             },
             "video_low_res": {
-              "url": "quests/1557483117667950642/1584588090280906903_720.mp4",
+              "url": "quests/1554217495173271572/1582841666891685969_720.mp4",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1557483117667950642/1582836483482460220.jpg"
+              "thumbnail": "quests/1554217495173271572/1582841704803991692.jpg"
             },
             "video_hls": {
-              "url": "quests/1557483117667950642/1584588090280906903.m3u8",
+              "url": "quests/1554217495173271572/1582841666891685969.m3u8",
               "width": 1920,
               "height": 1080,
-              "thumbnail": "quests/1557483117667950642/1582836483482460220.jpg"
+              "thumbnail": "quests/1554217495173271572/1582841704803991692.jpg"
             }
           },
           "messages": {
@@ -49321,22 +49321,22 @@
           "target": 29,
           "assets": {
             "video": {
-              "url": "quests/1557483117667950642/1582836549458989146_1080.mp4",
+              "url": "quests/1554217495173271572/1582841667260653779_1080.mp4",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1557483117667950642/1582836483482460220.jpg"
+              "thumbnail": "quests/1554217495173271572/1582841704803991692.jpg"
             },
             "video_low_res": {
-              "url": "quests/1557483117667950642/1582836549458989146_720.mp4",
+              "url": "quests/1554217495173271572/1582841667260653779_720.mp4",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1557483117667950642/1582836483482460220.jpg"
+              "thumbnail": "quests/1554217495173271572/1582841704803991692.jpg"
             },
             "video_hls": {
-              "url": "quests/1557483117667950642/1582836549458989146.m3u8",
+              "url": "quests/1554217495173271572/1582841667260653779.m3u8",
               "width": 1080,
               "height": 1920,
-              "thumbnail": "quests/1557483117667950642/1582836483482460220.jpg"
+              "thumbnail": "quests/1554217495173271572/1582841704803991692.jpg"
             }
           },
           "messages": {
@@ -49370,9 +49370,9 @@
     },
     "share_policy": "shareable_everywhere",
     "cta_config": {
-      "link": "https://app.powster.com/universalstudios/werwulf-intl/fr/",
+      "link": "https://www.universalpictures.de/micro/werwulf#iframe1",
       "button_label": "Learn More",
-      "subtitle": "Le 6 janvier au cinéma."
+      "subtitle": "Ab 7. Januar nur im Kino!"
     }
   }
 ]
