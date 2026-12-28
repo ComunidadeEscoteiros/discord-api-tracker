@@ -49695,5 +49695,637 @@
       "link": "https://www.roblox.com/pl/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
       "button_label": "Play Now"
     }
+  },
+  {
+  "id": "1578201686810300507",
+  "config_version": 2,
+  "starts_at": "2026-12-28T17:00:00+00:00",
+  "expires_at": "2027-01-07T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.roblox.com/ja/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "id": "363445589247131668",
+    "name": "Roblox"
+  },
+  "assets": {
+    "hero": "quests/1578201686810300507/1583524602766827652.jpg",
+    "hero_video": "quests/1555736600657395752/1562928000738263281_720.mp4",
+    "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
+    "quest_bar_hero": "quests/1578201686810300507/1583524602766827652.jpg",
+    "quest_bar_hero_video": "quests/1555736600657395752/1562928000738263281_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+    "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+    "logotype_light": "quests/1578201686810300507/1583524602909425806.png",
+    "logotype_dark": "quests/1578201686810300507/1583524602909425806.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "ドレス・トゥ・インプレス",
+    "game_title": "ドレス・トゥ・インプレス on Roblox",
+    "game_publisher": "ROBLOX"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "PLAY_ON_DESKTOP": {
+        "type": "PLAY_ON_DESKTOP",
+        "target": 900,
+        "applications": [
+          {
+            "id": "363445589247131668"
+          }
+        ]
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "700 Orbs",
+          "name_with_article": "700 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 700,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-02-06T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://www.roblox.com/ja/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "button_label": "Play Now"
   }
+},
+  {
+  "id": "1578201948015042753",
+  "config_version": 2,
+  "starts_at": "2026-12-28T17:00:00+00:00",
+  "expires_at": "2027-01-07T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.roblox.com/ko/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "id": "363445589247131668",
+    "name": "Roblox"
+  },
+  "assets": {
+    "hero": "quests/1578201948015042753/1583523788627120138.jpg",
+    "hero_video": "quests/1578201948015042753/1583523857212645446_720.mp4",
+    "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
+    "quest_bar_hero": "quests/1578201948015042753/1583523788627120138.jpg",
+    "quest_bar_hero_video": "quests/1578201948015042753/1583523857212645446_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+    "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+    "logotype_light": "quests/1578201948015042753/1583523789239746583.png",
+    "logotype_dark": "quests/1578201948015042753/1583523789239746583.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "패션 리더 도전하기",
+    "game_title": "패션 리더 도전하기 on Roblox",
+    "game_publisher": "ROBLOX"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "PLAY_ON_DESKTOP": {
+        "type": "PLAY_ON_DESKTOP",
+        "target": 900,
+        "applications": [
+          {
+            "id": "363445589247131668"
+          }
+        ]
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "700 Orbs",
+          "name_with_article": "700 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 700,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-02-06T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://www.roblox.com/ko/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "button_label": "Play Now"
+  }
+},
+  {
+  "id": "1570907955723894947",
+  "config_version": 2,
+  "starts_at": "2026-12-28T17:00:00+00:00",
+  "expires_at": "2027-01-07T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.roblox.com/de/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "id": "363445589247131668",
+    "name": "Roblox"
+  },
+  "assets": {
+    "hero": "quests/1570907955723894947/1583534069139111956.jpg",
+    "hero_video": "quests/1570907955723894947/1583534655486042233_720.mp4",
+    "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
+    "quest_bar_hero": "quests/1570907955723894947/1583534069139111956.jpg",
+    "quest_bar_hero_video": "quests/1570907955723894947/1583534655486042233_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1555718124269998120/1559975225859510362.png",
+    "game_tile_dark": "quests/1555718124269998120/1559975225825956042.png",
+    "logotype_light": "quests/1570907955723894947/1583534070258737425.png",
+    "logotype_dark": "quests/1570907955723894947/1583534070258737425.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Dress To Impress",
+    "game_title": "Dress To Impress on Roblox",
+    "game_publisher": "ROBLOX"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "PLAY_ON_DESKTOP": {
+        "type": "PLAY_ON_DESKTOP",
+        "target": 900,
+        "applications": [
+          {
+            "id": "363445589247131668"
+          }
+        ]
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "700 Orbs",
+          "name_with_article": "700 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 700,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-02-06T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://www.roblox.com/de/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "button_label": "Play Now"
+  }
+},
+  {
+  "id": "1570909164467654798",
+  "config_version": 2,
+  "starts_at": "2026-12-28T17:00:00+00:00",
+  "expires_at": "2027-01-07T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.roblox.com/th/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "id": "363445589247131668",
+    "name": "Roblox"
+  },
+  "assets": {
+    "hero": "quests/1570909164467654798/1583525264304906312.jpg",
+    "hero_video": "quests/1570909164467654798/1583525339475353702_720.mp4",
+    "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
+    "quest_bar_hero": "quests/1570909164467654798/1583525264304906312.jpg",
+    "quest_bar_hero_video": "quests/1570909164467654798/1583525339475353702_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+    "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+    "logotype_light": "quests/1570909164467654798/1583525264095449148.png",
+    "logotype_dark": "quests/1570909164467654798/1583525264095449148.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "แต่งตัวให้ประทับใจ",
+    "game_title": "แต่งตัวให้ประทับใจ on Roblox",
+    "game_publisher": "ROBLOX"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "PLAY_ON_DESKTOP": {
+        "type": "PLAY_ON_DESKTOP",
+        "target": 900,
+        "applications": [
+          {
+            "id": "363445589247131668"
+          }
+        ]
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "700 Orbs",
+          "name_with_article": "700 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 700,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-02-06T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://www.roblox.com/th/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "button_label": "Play Now"
+  }
+},
+  {
+  "id": "1570908893507358884",
+  "config_version": 2,
+  "starts_at": "2026-12-28T17:00:00+00:00",
+  "expires_at": "2027-01-07T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.roblox.com/es/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "id": "363445589247131668",
+    "name": "Roblox"
+  },
+  "assets": {
+    "hero": "quests/1570908893507358884/1583531274151272519.jpg",
+    "hero_video": "quests/1570908893507358884/1583531671561703596_720.mp4",
+    "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
+    "quest_bar_hero": "quests/1570908893507358884/1583531274151272519.jpg",
+    "quest_bar_hero_video": "quests/1570908893507358884/1583531671561703596_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+    "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+    "logotype_light": "quests/1570908893507358884/1583531274331492443.png",
+    "logotype_dark": "quests/1570908893507358884/1583531274331492443.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Vestirse para impresionar",
+    "game_title": "Vestirse para impresionar on Roblox",
+    "game_publisher": "ROBLOX"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "PLAY_ON_DESKTOP": {
+        "type": "PLAY_ON_DESKTOP",
+        "target": 900,
+        "applications": [
+          {
+            "id": "363445589247131668"
+          }
+        ]
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "700 Orbs",
+          "name_with_article": "700 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 700,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-02-06T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://www.roblox.com/es/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "button_label": "Play Now"
+  }
+},
+  {
+  "id": "1570910809524142101",
+  "config_version": 2,
+  "starts_at": "2026-12-28T17:00:00+00:00",
+  "expires_at": "2027-01-07T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304\t",
+    "id": "363445589247131668",
+    "name": "Roblox"
+  },
+  "assets": {
+    "hero": "quests/1570910809524142101/1583254377160900618.jpg",
+    "hero_video": "quests/1570910809524142101/1583254430453731548_720.mp4",
+    "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
+    "quest_bar_hero": "quests/1570910809524142101/1583254377160900618.jpg",
+    "quest_bar_hero_video": "quests/1570910809524142101/1583254430453731548_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
+    "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
+    "logotype_light": "quests/1570910809524142101/1581044915268223006.png",
+    "logotype_dark": "quests/1570910809524142101/1583254376934412499.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Dress to Impress",
+    "game_title": "Dress to Impress on Roblox",
+    "game_publisher": "ROBLOX"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "PLAY_ON_DESKTOP": {
+        "type": "PLAY_ON_DESKTOP",
+        "target": 900,
+        "applications": [
+          {
+            "id": "363445589247131668"
+          }
+        ]
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "700 Orbs",
+          "name_with_article": "700 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 700,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-02-06T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304\t",
+    "button_label": "Play Now"
+  }
+},
+  {
+  "id": "1581046306967920793",
+  "config_version": 2,
+  "starts_at": "2026-12-28T17:00:00+00:00",
+  "expires_at": "2027-01-07T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304\t",
+    "id": "545364944258990091",
+    "name": "Discord"
+  },
+  "assets": {
+    "hero": "quests/1581046306967920793/1583256244821696573.jpg",
+    "hero_video": "quests/1581046306967920793/1583256305328464004_720.mp4",
+    "quest_bar_hero_blurhash": "xwcGDIA2qJlWeIeBj2mzn0b7SQ==",
+    "quest_bar_hero": "quests/1581046306967920793/1583256076856463562.jpg",
+    "quest_bar_hero_video": "quests/1581046306967920793/1583256125564784650_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1581046306967920793/1583255863299407992.png",
+    "game_tile_dark": "quests/1581046306967920793/1583255863286698005.png",
+    "logotype_light": "quests/1581046306967920793/1583255921134674031.png",
+    "logotype_dark": "quests/1581046306967920793/1583255921134674031.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Dress to Impress",
+    "game_title": "Dress to Impress on Roblox",
+    "game_publisher": "ROBLOX"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "WATCH_VIDEO": {
+        "type": "WATCH_VIDEO",
+        "target": 29,
+        "assets": {
+          "video": {
+            "url": "quests/1581046306967920793/1583256076827099337_1080.mp4",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1581046306967920793/1583256076856463562.jpg"
+          },
+          "video_low_res": {
+            "url": "quests/1581046306967920793/1583256076827099337_720.mp4",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1581046306967920793/1583256076856463562.jpg"
+          },
+          "video_hls": {
+            "url": "quests/1581046306967920793/1583256076827099337.m3u8",
+            "width": 1920,
+            "height": 1080,
+            "thumbnail": "quests/1581046306967920793/1583256076856463562.jpg"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      },
+      "WATCH_VIDEO_ON_MOBILE": {
+        "type": "WATCH_VIDEO_ON_MOBILE",
+        "target": 29,
+        "assets": {
+          "video": {
+            "url": "quests/1581046306967920793/1583256077468966942_1080.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1581046306967920793/1583256076856463562.jpg"
+          },
+          "video_low_res": {
+            "url": "quests/1581046306967920793/1583256077468966942_720.mp4",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1581046306967920793/1583256076856463562.jpg"
+          },
+          "video_hls": {
+            "url": "quests/1581046306967920793/1583256077468966942.m3u8",
+            "width": 1080,
+            "height": 1920,
+            "thumbnail": "quests/1581046306967920793/1583256076856463562.jpg"
+          }
+        },
+        "messages": {
+          "video_title": "PLACEHOLDER"
+        }
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 3,
+        "sku_id": "1581068441111105686",
+        "asset": "quests/1581046306967920793/1583551935074799797.mp4",
+        "asset_video": null,
+        "messages": {
+          "name": "Dress to Impress Avatar Decoration",
+          "name_with_article": "a Dress to Impress Avatar Decoration",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "expires_at": "2027-03-06T01:00:00+00:00",
+        "expires_at_premium": null,
+        "expiration_mode": 3
+      }
+    ],
+    "rewards_expire_at": "2027-02-06T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304\t",
+    "button_label": "Play Now"
+  }
+},
+  {
+  "id": "1570908192463130645",
+  "config_version": 2,
+  "starts_at": "2026-12-28T17:00:00+00:00",
+  "expires_at": "2027-01-07T01:00:00+00:00",
+  "features": [15],
+  "application": {
+    "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "id": "363445589247131668",
+    "name": "Roblox"
+  },
+  "assets": {
+    "hero": "quests/1570908192463130645/1583533486030065805.jpg",
+    "hero_video": "quests/1570908192463130645/1583533538983280721_720.mp4",
+    "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
+    "quest_bar_hero": "quests/1570908192463130645/1583533486030065805.jpg",
+    "quest_bar_hero_video": "quests/1570908192463130645/1583533538983280721_720.mp4",
+    "game_tile": "PLACEHOLDER",
+    "logotype": "PLACEHOLDER",
+    "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+    "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+    "logotype_light": "quests/1570908192463130645/1583533486113947668.png",
+    "logotype_dark": "quests/1570908192463130645/1583533486113947668.png"
+  },
+  "colors": {
+    "primary": "#4752C4",
+    "secondary": "#000000"
+  },
+  "messages": {
+    "quest_name": "Dress to Impress",
+    "game_title": "Dress to Impress by Roblox",
+    "game_publisher": "ROBLOX"
+  },
+  "task_config_v2": {
+    "tasks": {
+      "PLAY_ON_DESKTOP": {
+        "type": "PLAY_ON_DESKTOP",
+        "target": 900,
+        "applications": [
+          {
+            "id": "363445589247131668"
+          }
+        ]
+      }
+    },
+    "join_operator": "or"
+  },
+  "rewards_config": {
+    "assignment_method": 1,
+    "rewards": [
+      {
+        "type": 4,
+        "sku_id": "1287881739531976815",
+        "messages": {
+          "name": "700 Orbs",
+          "name_with_article": "700 Orbs",
+          "redemption_instructions_by_platform": {
+            "0": "PLACEHOLDER"
+          }
+        },
+        "orb_quantity": 700,
+        "premium_orb_quantity": null
+      }
+    ],
+    "rewards_expire_at": "2027-02-06T01:00:00+00:00",
+    "platforms": [0]
+  },
+  "share_policy": "shareable_everywhere",
+  "cta_config": {
+    "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+    "button_label": "Play Now"
+  }
+}
 ]
