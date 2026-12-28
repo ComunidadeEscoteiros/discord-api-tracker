@@ -49620,7 +49620,7 @@
     }
   },
   {
-    "id": "1570908192463130645",
+    "id": "1570910809524142101",
     "config_version": 2,
     "starts_at": "2026-12-28T17:00:00+00:00",
     "expires_at": "2027-01-07T01:00:00+00:00",
@@ -49628,22 +49628,22 @@
       15
     ],
     "application": {
-      "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+      "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304\t",
       "id": "363445589247131668",
       "name": "Roblox"
     },
     "assets": {
-      "hero": "quests/1570908192463130645/1583533486030065805.jpg",
-      "hero_video": "quests/1570908192463130645/1583533538983280721_720.mp4",
+      "hero": "quests/1570910809524142101/1583254377160900618.jpg",
+      "hero_video": "quests/1570910809524142101/1583254430453731548_720.mp4",
       "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
-      "quest_bar_hero": "quests/1570908192463130645/1583533486030065805.jpg",
-      "quest_bar_hero_video": "quests/1570908192463130645/1583533538983280721_720.mp4",
+      "quest_bar_hero": "quests/1570910809524142101/1583254377160900618.jpg",
+      "quest_bar_hero_video": "quests/1570910809524142101/1583254430453731548_720.mp4",
       "game_tile": "PLACEHOLDER",
       "logotype": "PLACEHOLDER",
-      "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
-      "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-      "logotype_light": "quests/1570908192463130645/1583533486113947668.png",
-      "logotype_dark": "quests/1570908192463130645/1583533486113947668.png"
+      "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
+      "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
+      "logotype_light": "quests/1570910809524142101/1581044915268223006.png",
+      "logotype_dark": "quests/1570910809524142101/1583254376934412499.png"
     },
     "colors": {
       "primary": "#4752C4",
@@ -49651,7 +49651,7 @@
     },
     "messages": {
       "quest_name": "Dress to Impress",
-      "game_title": "Dress to Impress by Roblox",
+      "game_title": "Dress to Impress on Roblox",
       "game_publisher": "ROBLOX"
     },
     "task_config_v2": {
@@ -49692,7 +49692,7 @@
     },
     "share_policy": "shareable_everywhere",
     "cta_config": {
-      "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+      "link": "https://www.roblox.com/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304\t",
       "button_label": "Play Now"
     }
   }
