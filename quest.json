@@ -49620,7 +49620,7 @@
     }
   },
   {
-    "id": "1578201948015042753",
+    "id": "1578201686810300507",
     "config_version": 2,
     "starts_at": "2026-12-28T17:00:00+00:00",
     "expires_at": "2027-01-07T01:00:00+00:00",
@@ -49628,30 +49628,30 @@
       15
     ],
     "application": {
-      "link": "https://www.roblox.com/ko/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+      "link": "https://www.roblox.com/ja/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
       "id": "363445589247131668",
       "name": "Roblox"
     },
     "assets": {
-      "hero": "quests/1578201948015042753/1583523788627120138.jpg",
-      "hero_video": "quests/1578201948015042753/1583523857212645446_720.mp4",
+      "hero": "quests/1578201686810300507/1583524602766827652.jpg",
+      "hero_video": "quests/1555736600657395752/1562928000738263281_720.mp4",
       "quest_bar_hero_blurhash": "JTcGGoSr6D+PYtR4uFB0DVY=",
-      "quest_bar_hero": "quests/1578201948015042753/1583523788627120138.jpg",
-      "quest_bar_hero_video": "quests/1578201948015042753/1583523857212645446_720.mp4",
+      "quest_bar_hero": "quests/1578201686810300507/1583524602766827652.jpg",
+      "quest_bar_hero_video": "quests/1555736600657395752/1562928000738263281_720.mp4",
       "game_tile": "PLACEHOLDER",
       "logotype": "PLACEHOLDER",
       "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
       "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
-      "logotype_light": "quests/1578201948015042753/1583523789239746583.png",
-      "logotype_dark": "quests/1578201948015042753/1583523789239746583.png"
+      "logotype_light": "quests/1578201686810300507/1583524602909425806.png",
+      "logotype_dark": "quests/1578201686810300507/1583524602909425806.png"
     },
     "colors": {
       "primary": "#4752C4",
       "secondary": "#000000"
     },
     "messages": {
-      "quest_name": "패션 리더 도전하기",
-      "game_title": "패션 리더 도전하기 on Roblox",
+      "quest_name": "ドレス・トゥ・インプレス",
+      "game_title": "ドレス・トゥ・インプレス on Roblox",
       "game_publisher": "ROBLOX"
     },
     "task_config_v2": {
@@ -49692,7 +49692,7 @@
     },
     "share_policy": "shareable_everywhere",
     "cta_config": {
-      "link": "https://www.roblox.com/ko/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
+      "link": "https://www.roblox.com/ja/games/15101393044/Dress-To-Impress?gsrbx=1&ad_name=2DO5I304",
       "button_label": "Play Now"
     }
   }
