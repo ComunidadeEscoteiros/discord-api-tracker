@@ -50560,99 +50560,225 @@
     }
   },
   {
-  "id": "1583097271661105204",
-  "config_version": 2,
-  "starts_at": "2026-12-28T18:00:00+00:00",
-  "expires_at": "2027-01-04T01:00:00+00:00",
-  "features": [15],
-  "application": {
-    "link": "https://www.dreamgames.com/games/royal-kingdom",
-    "id": "545364944258990091",
-    "name": "Discord"
-  },
-  "assets": {
-    "hero": "quests/1578413536315441232/1580572301617922229.jpg",
-    "quest_bar_hero_blurhash": "mhgKHIT0zOpgmnd6doangMwvhQ==",
-    "quest_bar_hero": "quests/1581967968185622560/1581976458665005107.jpg",
-    "quest_bar_hero_video": "quests/1581967968185622560/1581976486775365632_720.mp4",
-    "game_tile": "PLACEHOLDER",
-    "logotype": "PLACEHOLDER",
-    "game_tile_light": "quests/1578413536315441232/1578432380396380220.png",
-    "game_tile_dark": "quests/1578413536315441232/1578432380396380220.png",
-    "logotype_light": "quests/1578413536315441232/1578432534314881044.png",
-    "logotype_dark": "quests/1578413536315441232/1578432534314881044.png"
-  },
-  "colors": {
-    "primary": "#4752C4",
-    "secondary": "#000000"
-  },
-  "messages": {
-    "quest_name": "Royal Kingdom",
-    "game_title": "Royal Kingdom",
-    "game_publisher": "Dream Games"
-  },
-  "task_config_v2": {
-    "tasks": {
-      "WATCH_VIDEO_ON_MOBILE": {
-        "type": "WATCH_VIDEO_ON_MOBILE",
-        "target": 66,
-        "assets": {
-          "video": {
-            "url": "quests/1581967968185622560/1581973031327109171_1080.mp4",
-            "width": 1080,
-            "height": 1920,
-            "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
-          },
-          "video_low_res": {
-            "url": "quests/1581967968185622560/1581973031327109171_720.mp4",
-            "width": 1080,
-            "height": 1920,
-            "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
-          },
-          "video_hls": {
-            "url": "quests/1581967968185622560/1581973031327109171.m3u8",
-            "width": 1080,
-            "height": 1920,
-            "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
-          }
-        },
-        "messages": {
-          "video_title": "PLACEHOLDER"
-        }
-      }
-    },
-    "join_operator": "or"
-  },
-  "rewards_config": {
-    "assignment_method": 1,
-    "rewards": [
-      {
-        "type": 4,
-        "sku_id": "1287881739531976815",
-        "messages": {
-          "name": "200 Orbs",
-          "name_with_article": "200 Orbs",
-          "redemption_instructions_by_platform": {
-            "0": "PLACEHOLDER"
-          }
-        },
-        "orb_quantity": 200,
-        "premium_orb_quantity": null
-      }
+    "id": "1583097271661105204",
+    "config_version": 2,
+    "starts_at": "2026-12-28T18:00:00+00:00",
+    "expires_at": "2027-01-04T01:00:00+00:00",
+    "features": [
+      15
     ],
-    "rewards_expire_at": "2027-02-03T01:00:00+00:00",
-    "platforms": [0]
+    "application": {
+      "link": "https://www.dreamgames.com/games/royal-kingdom",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1578413536315441232/1580572301617922229.jpg",
+      "quest_bar_hero_blurhash": "mhgKHIT0zOpgmnd6doangMwvhQ==",
+      "quest_bar_hero": "quests/1581967968185622560/1581976458665005107.jpg",
+      "quest_bar_hero_video": "quests/1581967968185622560/1581976486775365632_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1578413536315441232/1578432380396380220.png",
+      "game_tile_dark": "quests/1578413536315441232/1578432380396380220.png",
+      "logotype_light": "quests/1578413536315441232/1578432534314881044.png",
+      "logotype_dark": "quests/1578413536315441232/1578432534314881044.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Royal Kingdom",
+      "game_title": "Royal Kingdom",
+      "game_publisher": "Dream Games"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 66,
+          "assets": {
+            "video": {
+              "url": "quests/1581967968185622560/1581973031327109171_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1581967968185622560/1581973031327109171_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1581967968185622560/1581973031327109171.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1578413536315441232/1578433985523093657.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-02-03T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "android": {
+        "android_app_id": "com.dreamgames.royalkingdom"
+      },
+      "ios": {
+        "ios_app_id": "1606549505"
+      },
+      "link": "https://www.dreamgames.com/games/royal-kingdom",
+      "button_label": "Install"
+    }
   },
-  "share_policy": "shareable_everywhere",
-  "cta_config": {
-    "android": {
-      "android_app_id": "com.dreamgames.royalkingdom"
+  {
+    "id": "1584688723667194107",
+    "config_version": 2,
+    "starts_at": "2026-12-28T18:00:00+00:00",
+    "expires_at": "2027-01-11T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.karoshi.movie",
+      "id": "545364944258990091",
+      "name": "Discord"
     },
-    "ios": {
-      "ios_app_id": "1606549505"
+    "assets": {
+      "hero": "quests/1584688723667194107/1584689918225944637.jpg",
+      "quest_bar_hero_blurhash": "TPkGIooHSIh5d4d3B4h4kIc=",
+      "quest_bar_hero": "quests/1584688723667194107/1584689918225944637.jpg",
+      "quest_bar_hero_video": "quests/1584688723667194107/1585004705858322533_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1584688723667194107/1584689917852778566.png",
+      "game_tile_dark": "quests/1584688723667194107/1584689917852778566.png",
+      "logotype_light": "quests/1584688723667194107/1584689918112829481.png",
+      "logotype_dark": "quests/1584688723667194107/1584689918112829481.png"
     },
-    "link": "https://www.dreamgames.com/games/royal-kingdom",
-    "button_label": "Install"
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "KARŌSHI Trailer",
+      "game_title": "KARŌSHI. Work Kills. In Theaters Feb. 5.",
+      "game_publisher": "Lionsgate"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 143,
+          "assets": {
+            "video": {
+              "url": "quests/1584688723667194107/1584699468828114964_1080.mp4",
+              "width": 1918,
+              "height": 960,
+              "thumbnail": "quests/1584688723667194107/1584689917898793061.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1584688723667194107/1584699468828114964_720.mp4",
+              "width": 1918,
+              "height": 960,
+              "thumbnail": "quests/1584688723667194107/1584689917898793061.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1584688723667194107/1584699468828114964.m3u8",
+              "width": 1918,
+              "height": 960,
+              "thumbnail": "quests/1584688723667194107/1584689917898793061.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 143,
+          "assets": {
+            "video": {
+              "url": "quests/1584688723667194107/1585004960095936654_1080.mp4",
+              "width": 607,
+              "height": 1080,
+              "thumbnail": "quests/1584688723667194107/1584689917898793061.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1584688723667194107/1585004960095936654_720.mp4",
+              "width": 607,
+              "height": 1080,
+              "thumbnail": "quests/1584688723667194107/1584689917898793061.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1584688723667194107/1585004960095936654.m3u8",
+              "width": 607,
+              "height": 1080,
+              "thumbnail": "quests/1584688723667194107/1584689917898793061.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-02-10T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.karoshi.movie",
+      "button_label": "Learn More",
+      "subtitle": "KARŌSHI. Work Kills. In Theaters Feb. 5."
+    }
   }
-}
 ]
