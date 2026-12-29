@@ -313,23 +313,28 @@
     "title": "Custom app store overlay",
     "hash_key": null,
     "platforms": [
-      "android"
+      "android",
+      "ios"
     ],
     "variants": [
       {
         "variant": 0,
         "from": 0,
-        "to": 5,
+        "to": 20,
         "ranges": [
-          "0 - 500"
+          "0 - 500",
+          "1000 - 1750",
+          "2500 - 3250"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 5,
+        "from": 20,
+        "to": 20,
         "ranges": [
-          "500 - 1000"
+          "500 - 1000",
+          "1750 - 2500",
+          "3750 - 4500"
         ]
       }
     ]
@@ -2896,24 +2901,19 @@
     "id": "2026-10-android-seamless-pip",
     "title": "Android seamless pip",
     "hash_key": null,
-    "platforms": [
-      "android",
-      "desktop"
-    ],
+    "platforms": [],
     "variants": [
+      {
+        "variant": 1,
+        "from": 100,
+        "to": 0,
+        "ranges": []
+      },
       {
         "variant": 0,
         "from": 50,
         "to": 0,
         "ranges": []
-      },
-      {
-        "variant": 1,
-        "from": 50,
-        "to": 100,
-        "ranges": [
-          "0 - 10000"
-        ]
       }
     ]
   },
